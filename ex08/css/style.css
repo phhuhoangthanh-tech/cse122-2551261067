@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px 15px;
+    font-size: 14px;
+    color: #1E293B;
+    line-height: 1.5;
+}
+
+.khung-trang {
+    max-width: 960px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+header {
+    padding: 16px 24px;
+    border-bottom: 2px solid #1668C1;
+}
+
+header h1 {
+    margin: 0;
+    color: #1668C1;
+    font-size: 24px;
+}
+
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    align-items: stretch;
+}
+
+nav {
+    background-color: #F4F7FA;
+    border-right: 1px solid #ced3da;
+    padding: 18px 16px;
+}
+
+.tieu-de-menu {
+    font-size: 11px;
+    font-weight: bold;
+    color: #64748B;
+    margin: 0 0 12px 0;
+    letter-spacing: 0.5px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin-bottom: 10px;
+}
+
+nav a {
+    color: #1668C1;
+    text-decoration: none;
+    font-size: 13.5px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px 24px;
+}
+
+.chuyen-muc {
+    margin-bottom: 28px;
+}
+
+.thanh-tieu-de {
+    background-color: #1668C1;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 7px 14px;
+    border-radius: 4px;
+    margin: 0 0 14px 0;
+}
+
+.bai-viet {
+    display: grid;
+    grid-template-columns: 1fr 140px;
+    gap: 16px;
+    align-items: start;
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.noi-dung-bai h3 {
+    color: #1668C1;
+    font-size: 14px;
+    margin: 0 0 6px 0;
+}
+
+.noi-dung-bai p {
+    margin: 0;
+    font-size: 13px;
+    color: #334155;
+}
+
+.bai-viet img {
+    width: 140px;
+    height: auto;
+    display: block;
+    border-radius: 3px;
+}
+
+.cuoi-muc {
+    text-align: right;
+    margin: 6px 0 0 0;
+}
+
+.cuoi-muc a {
+    color: #1668C1;
+    font-size: 12.5px;
+    text-decoration: none;
+}
+
+.cuoi-muc a:hover {
+    text-decoration: underline;
+}
