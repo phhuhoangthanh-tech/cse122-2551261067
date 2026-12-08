@@ -1,0 +1,64 @@
+# CSE122 — Fundamental Web Application Development
+
+Coursework archive for the subject *Phát triển ứng dụng web cơ bản* (CSE122),
+Thuy Loi University. Every exercise lives in its own folder and carries its own
+`README.md`.
+
+## Description
+
+The eleven exercises form a progressive series: static text and image layout,
+lists, tables, anchor navigation, Flexbox, forms, figures and finally DOM
+events. The code is plain HTML5, CSS3 and vanilla JavaScript — no framework, no
+build step.
+
+Repository rules applied to every exercise folder:
+
+- One folder per exercise: `exNN/index.html`, `exNN/css/style.css`, `exNN/images/`.
+- Semantic landmarks (`main`, `header`, `nav`, `section`, `article`, `footer`).
+- Repeated colours declared once in `:root` and consumed through `var()`.
+- A `@media (max-width: 700px)` block so each page is readable on a phone.
+- A `README.md` with Description, Installation & Run, Usage, Screenshot and
+  Author & Contact sections.
+- A `.gitignore` that keeps OS and editor artifacts out of the repository.
+
+## Installation & Run
+
+```bash
+git clone https://github.com/phhuhoangthanh-tech/cse122-2551261067.git
+cd cse122-2551261067
+```
+
+Open `exNN/index.html` directly in Chrome or Edge, or use GitHub Pages:
+
+```text
+https://phhuhoangthanh-tech.github.io/cse122-2551261067/exNN/
+```
+
+## Usage
+
+| Exercise | Topic | Interactive |
+|---|---|---|
+| [ex01](ex01/) | Four seasons poem, `<br>` and `<hr>` | No |
+| [ex02](ex02/) | Travel banner with a floated image | No |
+| [ex03](ex03/) | Lead paragraph, drop cap, floated photo | No |
+| [ex04](ex04/) | `<span>` subtitle and `<strong>` keywords | No |
+| [ex05](ex05/) | Two-column page and list styles | No |
+| [ex06](ex06/) | Table with `<thead>` and `<tbody>` | No |
+| [ex07](ex07/) | Nested blocks and a slogan band | No |
+| [ex08](ex08/) | Anchor menu with semantic landmarks | Yes |
+| [ex09](ex09/) | Personal CV built with Flexbox | No |
+| [ex10](ex10/) | Contact form and browser validation | Yes |
+| [ex11](ex11/) | Photo gallery with `figure` / `figcaption` | No |
+
+## Screenshot
+
+*Figure: the repository landing page rendered from this README on GitHub.*
+
+## Author & Contact
+
+- **Name:** Phu Hoang Thanh
+- **Student ID:** 2551261067
+- **Email:** phhuhoangthanh@gmail.com
+- **University:** Thuy Loi University (TLU)
+- **Course:** CSE122 — Fundamental Web Application Development
+- **GitHub:** https://github.com/phhuhoangthanh-tech
