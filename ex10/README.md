@@ -38,9 +38,6 @@ reloads the page.
 
 ## Known issues
 
-- The message box is written `id="'noi-dung"` with a stray quote, so its label is
-  not linked and clicking "Nội dung" does not focus it.
-- `.theform header h1` misses the real class `.the-form`, so that rule never applies.
 - Inputs, select and textarea have no base `border` or `padding` rule, only a
   `:focus` one, so they render with browser defaults.
 - `align-items: center` on `body` does nothing without `display: flex`, and the
