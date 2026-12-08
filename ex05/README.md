@@ -6,6 +6,8 @@ A two-column company profile for a flower shop: a rose photo on the left and
 two labelled list blocks on the right. The exercise practises CSS Grid for the
 page skeleton and the different `list-style-type` markers.
 
+- `.khung-chua` caps the page at `max-width: 750px` and centres it, and the grid is
+  nested inside that wrapper so both columns stay under the title.
 - `.bo-cuc-2-cot` is a grid with `grid-template-columns: 220px 1fr` and `gap: 24px`.
 - `align-items: start` keeps the short left column from stretching to the text height.
 - `.cot-trai img` uses `max-width: 100%` with `height: auto` so the gif never overflows.
