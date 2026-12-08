@@ -1,0 +1,122 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #efefef;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 36px 24px;
+    color: #1E293B;
+    font-size: 14px;
+    align-items: center;
+}
+
+.the-form {
+    max-width: 660px;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    overflow: hidden;
+}
+
+.the-form header {
+    background-color: #0F766E;
+    color: #FFFFFF;
+    padding: 16px 24px;
+}
+
+.theform header h1 {
+    margin: 0 0 4px 0;
+    font-size: 18px;
+}
+
+.the-form header p {
+    margin: 0;
+    font-size: 13px;
+
+}
+
+form {
+    padding: 24px 26px;
+}
+
+.dong-2-cot {
+    gap: 16px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+
+
+.nhom-nhap {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+
+}
+
+.nhom-nhap label {
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 6px;
+    color: #0F766E;
+}
+
+.nhom-nhap input:focus,
+.nhom-nhap select:focus,
+.nhom-nhap textarea:focus {
+    outline: none;
+    border-color: #0F766E;
+}
+
+.nhom-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.nhom-checkbox input {
+    width: 16px;
+    height: 16px;
+    accent-color: #0F766E;
+    cursor: pointer;
+}
+
+.nhom-checkbox label {
+    font-size: 13.5px;
+    color: #334155;
+    cursor: pointer;
+}
+
+.nhom-nut {
+    display: flex;
+    gap: 12px;
+}
+
+.nhom-nut button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-gui {
+    background-color: #0F766E;
+    color: #FFFFFF;
+}
+
+.btn-gui:hover {
+    background-color: #0D625B;
+}
+
+.btn-nhap-lai {
+    background-color: #E2E8F0;
+    color: #1E293B;
+}
+
+.btn-nhap-lai:hover {
+    background-color: #CBD5E1;
+}
