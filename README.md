@@ -16,7 +16,7 @@ Repository rules applied to every exercise folder:
 - One folder per exercise: `exNN/index.html`, `exNN/css/style.css`, `exNN/images/`.
 - Semantic landmarks (`main`, `header`, `nav`, `section`, `article`, `footer`).
 - Repeated colours declared once in `:root` and consumed through `var()`.
-- A `@media (max-width: 700px)` block so each page is readable on a phone.
+- A `@media` breakpoint so each page is readable on a phone.
 - A `README.md` with Description, Installation & Run, Usage, Screenshot and
   Author & Contact sections.
 - A `.gitignore` that keeps OS and editor artifacts out of the repository.
@@ -56,7 +56,7 @@ https://phhuhoangthanh-tech.github.io/cse122-2551261067/exNN/
 
 ## Author & Contact
 
-- **Name:** Phu Hoang Thanh
+- **Name:** Hoang Thanh Phu
 - **Student ID:** 2551261067
 - **Email:** phhuhoangthanh@gmail.com
 - **University:** Thuy Loi University (TLU)

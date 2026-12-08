@@ -39,7 +39,7 @@ Open `index.html` in Chrome or Edge. No dependency, no build step, works offline
 
 ## Author & Contact
 
-- **Name:** Phu Hoang Thanh
+- **Name:** Hoang Thanh Phu
 - **Student ID:** 2551261067
 - **Email:** phhuhoangthanh@gmail.com
 - **Course:** CSE122 — Fundamental Web Application Development
