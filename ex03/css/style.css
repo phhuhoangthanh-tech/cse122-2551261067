@@ -83,3 +83,28 @@ body {
     line-height: 0.85;
     padding: 0.1rem 0.4rem 0 0;
 }
+
+@media (max-width: 700px) {
+    body {
+        padding: 16px;
+    }
+
+    .bai-viet {
+        padding: 20px;
+    }
+
+    .bai-viet h1 {
+        font-size: 24px;
+    }
+
+    .anh-vinh-ha-long {
+        float: none;
+        display: block;
+        width: 100%;
+        margin: 0 0 16px;
+    }
+
+    .than-bai::first-letter {
+        font-size: 2.2rem;
+    }
+}
