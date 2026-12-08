@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0; 
+    box-sizing:border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #FFFFFF;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+.the-cv {   
+    width: 860px;
+    max-width: 100%;
+    margin: 0 auto;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    overflow: hidden;
+    background: #FFFFFF;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.cot-trai {
+    background: linear-gradient(180deg, #1565C0, #0D3F7A);
+    color: #FFFFFF;
+    padding: 36px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    flex-shrink: 0;
+    background: #FFFFFF;
+    color: #1565C0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.ho-ten {
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.chuc-danh {
+    font-size: 13px;
+    opacity: 0.9;
+    margin-bottom: 24px;
+}
+
+.lien-he {
+    font-size: 13px;
+    list-style: none;
+    text-align: left;
+    width: 100%;
+}
+
+.lien-he li {
+    margin-bottom: 10px;
+    word-break: break-word;
+}
+
+.cot-phai {
+    background: #FFFFFF;
+    padding: 32px 28px;
+    color: #000000;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.cot-phai h3 {
+    color: #1565C0;
+    font-size: 16px;
+    border-bottom: 2px solid #E3EBF5;
+    padding-bottom: 4px;
+    margin: 18px 0 10px;
+}
+
+.cot-phai h3:first-child {
+    margin-top: 0;
+}
+
+.ky-nang {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.ky-nang li {
+    background: #E3EBF5;
+    color: #1565C0;
+    font-size: 12px;
+    padding: 5px 14px;
+    border-radius: 999px;
+}
+
+.lien-ket a {
+    color: #1565C0;
+    text-decoration: none;
+}
+
+.lien-ket a:hover {
+    text-decoration: underline;
+}
