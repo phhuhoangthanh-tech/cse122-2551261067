@@ -1,12 +1,19 @@
+:root {
+    --primary: #1565C0;
+    --accent: #C62828;
+    --page-bg: #FFFFFF;
+    --on-primary: #FFFFFF;
+}
+
 * {
-    box-sizing: border box;
+    box-sizing: border-box;
 }
 
 body {
     margin: 0;
     padding: 24px;
     line-height: 1.7;
-    background-color: #FFFFFF;
+    background-color: var(--page-bg);
 }
 
 .bai-viet {
@@ -17,7 +24,7 @@ body {
 
 h1 {
     margin: 0 0 16px;
-    color: #1565C0;
+    color: var(--primary);
     font-size: 26px;
     text-align: center;
     text-transform: uppercase;
@@ -44,7 +51,7 @@ h1 span {
 
 .doan-van::first-letter {
     float: left;
-    color: #C62828;
+    color: var(--accent);
     font-size: 3rem;
     font-weight: bold;
     line-height: 0.85;
@@ -54,7 +61,7 @@ h1 span {
 .tieu-de-phu {
     margin: 22px 0 18px;
     padding: 10px 14px;
-    background-color: #1565C0;
-    color: #FFFFFF;
+    background-color: var(--primary);
+    color: var(--on-primary);
     text-align: right;
 }
