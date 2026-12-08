@@ -38,7 +38,7 @@ Open `index.html` in Chrome or Edge. The photo is stored in `ex03/images/`.
 
 ## Author & Contact
 
-- **Name:** Phu Hoang Thanh
+- **Name:** Hoang Thanh Phu
 - **Student ID:** 2551261067
 - **Email:** phhuhoangthanh@gmail.com
 - **Course:** CSE122 — Fundamental Web Application Development
