@@ -40,8 +40,6 @@ reloads the page.
 
 - Inputs, select and textarea have no base `border` or `padding` rule, only a
   `:focus` one, so they render with browser defaults.
-- `align-items: center` on `body` does nothing without `display: flex`, and the
-  file has no `:root` or `@media` block.
 
 ## Screenshot
 
