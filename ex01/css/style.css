@@ -72,3 +72,18 @@ body {
     border: 0;
     border-top: 1px solid var(--accent-blue);
 }
+
+@media (max-width: 700px) {
+    .trang-tho,
+    .khung-tho {
+        width: 100%;
+    }
+
+    .khung-tho {
+        padding: 16px;
+    }
+
+    .khung-tho h1 {
+        font-size: 22px;
+    }
+}
