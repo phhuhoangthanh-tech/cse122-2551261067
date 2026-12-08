@@ -61,3 +61,21 @@ body {
     border: 3px solid var(--image-border);
     border-radius: 4px;
 }
+
+@media (max-width: 700px) {
+    .banner {
+        margin: 20px auto;
+        padding: 20px;
+    }
+
+    .banner h1 {
+        font-size: 22px;
+    }
+
+    .anh-noi {
+        float: none;
+        display: block;
+        width: 100%;
+        margin: 0 0 16px;
+    }
+}
