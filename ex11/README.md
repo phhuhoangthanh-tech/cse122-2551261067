@@ -5,10 +5,16 @@
 A dark gallery page showing six landmarks as captioned cards in a responsive
 grid. The exercise practises `<figure>` with `<figcaption>` and image cropping.
 
+- `<main class="thu-vien">` caps the gallery at `max-width: 1000px`.
 - `.luoi-anh` is a grid of `repeat(3, 1fr)` with `gap: 18px`.
+- `@media (max-width: 860px)` drops the grid to two columns and `560px` to one.
+- The palette lives in `:root`: `--page-bg`, `--card-bg`, `--text`, `--text-soft`, `--muted`.
 - Each `<figure>` is a card: `background-color: #1E293B`, `border-radius: 10px`,
   `overflow: hidden` and the default figure margin reset to `0`.
 - `figure img` fixes every tile to `height: 170px` and crops with `object-fit: cover`.
+- Each `<img>` declares its real `width`/`height`, so the grid does not jump while the
+  photos load.
+- `figure:hover img` scales the photo to `1.05`; the card clips it with `overflow: hidden`.
 - `figcaption` keeps the numbered caption inside the dark card.
 - The six photos are named `1-…jpg` through `6-…jpg` so the grid order is obvious.
 
@@ -26,15 +32,7 @@ Open `index.html` in Chrome or Edge. The photos live in `ex11/images/`.
 1. Load the page and count two rows of three equal tiles.
 2. Check every photo keeps the same height even though the files differ.
 3. Read a caption and confirm it sits inside the card, not under the image edge.
-4. Narrow the window: the grid stays at three columns, so the tiles shrink.
-
-## Known issues
-
-- `repeat(3, 1fr)` is fixed; `repeat(auto-fill, minmax(240px, 1fr))` plus an
-  `@media` query would let the gallery drop to two or one column.
-- The `<img>` tags declare no `width`/`height`, so the layout shifts while photos load.
-- The wrapper is `<div class="thu-vien">` rather than `<main>`, and colours are
-  hard-coded instead of living in `:root`.
+4. Narrow the window: three columns become two below 860px, then one below 560px.
 
 ## Screenshot
 
@@ -44,7 +42,7 @@ Open `index.html` in Chrome or Edge. The photos live in `ex11/images/`.
 
 ## Author & Contact
 
-- **Name:** Phu Hoang Thanh
+- **Name:** Hoang Thanh Phu
 - **Student ID:** 2551261067
 - **Email:** phhuhoangthanh@gmail.com
 - **Course:** CSE122 — Fundamental Web Application Development
