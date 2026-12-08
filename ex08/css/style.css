@@ -1,3 +1,16 @@
+:root {
+    --primary: #1668C1;
+    --page-bg: #E8EEF5;
+    --card-bg: #FFFFFF;
+    --nav-bg: #F4F7FA;
+    --nav-rule: #CED3DA;
+    --rule: #E2E8F0;
+    --text: #1E293B;
+    --text-soft: #334155;
+    --muted: #64748B;
+    --card-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
 * {
     box-sizing: border-box;
 }
@@ -7,31 +20,31 @@ html {
 }
 
 body {
-    background-color: #E8EEF5;
+    background-color: var(--page-bg);
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
     padding: 20px 15px;
     font-size: 14px;
-    color: #1E293B;
+    color: var(--text);
     line-height: 1.5;
 }
 
 .khung-trang {
     max-width: 780px;
     margin: 0 auto;
-    background-color: #FFFFFF;
-    border: 1px solid #CBD5E1;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    background-color: var(--card-bg);
+    border: 1px solid var(--rule);
+    box-shadow: var(--card-shadow);
 }
 
 header {
     padding: 16px 24px;
-    border-bottom: 2px solid #1668C1;
+    border-bottom: 2px solid var(--primary);
 }
 
 header h1 {
     margin: 0;
-    color: #1668C1;
+    color: var(--primary);
     font-size: 24px;
 }
 
@@ -42,15 +55,15 @@ header h1 {
 }
 
 nav {
-    background-color: #F4F7FA;
-    border-right: 1px solid #ced3da;
+    background-color: var(--nav-bg);
+    border-right: 1px solid var(--nav-rule);
     padding: 18px 16px;
 }
 
 .tieu-de-menu {
     font-size: 11px;
     font-weight: bold;
-    color: #64748B;
+    color: var(--muted);
     margin: 0 0 12px 0;
     letter-spacing: 0.5px;
 }
@@ -66,7 +79,7 @@ nav li {
 }
 
 nav a {
-    color: #1668C1;
+    color: var(--primary);
     text-decoration: none;
     font-size: 13.5px;
 }
@@ -84,8 +97,8 @@ main {
 }
 
 .thanh-tieu-de {
-    background-color: #1668C1;
-    color: #FFFFFF;
+    background-color: var(--primary);
+    color: var(--card-bg);
     font-size: 14px;
     font-weight: bold;
     padding: 7px 14px;
@@ -100,11 +113,11 @@ main {
     align-items: start;
     padding-bottom: 14px;
     margin-bottom: 14px;
-    border-bottom: 1px solid #E2E8F0;
+    border-bottom: 1px solid var(--rule);
 }
 
 .noi-dung-bai h3 {
-    color: #1668C1;
+    color: var(--primary);
     font-size: 14px;
     margin: 0 0 6px 0;
 }
@@ -112,7 +125,7 @@ main {
 .noi-dung-bai p {
     margin: 0;
     font-size: 13px;
-    color: #334155;
+    color: var(--text-soft);
 }
 
 .bai-viet img {
@@ -120,6 +133,7 @@ main {
     height: auto;
     display: block;
     border-radius: 3px;
+    transition: transform 0.3s ease;
 }
 
 .cuoi-muc {
@@ -128,11 +142,38 @@ main {
 }
 
 .cuoi-muc a {
-    color: #1668C1;
+    color: var(--primary);
     font-size: 12.5px;
     text-decoration: none;
 }
 
 .cuoi-muc a:hover {
     text-decoration: underline;
+}
+
+.bai-viet img:hover {
+    transform: scale(1.03);
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px 8px;
+    }
+
+    .bo-cuc {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        border-right: none;
+        border-bottom: 1px solid var(--nav-rule);
+    }
+
+    .bai-viet {
+        grid-template-columns: 1fr 90px;
+    }
+
+    .bai-viet img {
+        width: 90px;
+    }
 }
