@@ -42,7 +42,7 @@ resolves the same way on Windows and on the Linux server behind GitHub Pages.
 
 ## Author & Contact
 
-- **Name:** Phu Hoang Thanh
+- **Name:** Hoang Thanh Phu
 - **Student ID:** 2551261067
 - **Email:** phhuhoangthanh@gmail.com
 - **Course:** CSE122 — Fundamental Web Application Development
