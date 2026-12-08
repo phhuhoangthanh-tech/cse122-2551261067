@@ -8,10 +8,15 @@ and their labels.
 
 - `.dong-2-cot` is a grid of `1fr 1fr`, so name/email and phone/subject sit in pairs.
 - Every `<label>` is bound to its control through matching `for` and `id`.
+- `:root` holds the teal palette: `--primary`, `--primary-dark`, `--page-bg`,
+  `--card-bg`, `--ink`, `--text-soft`, `--chip`, `--chip-hover`.
 - `<input type="email">` and `required` let the browser validate before submit.
 - `.nhom-nhap` stacks label above control with `flex-direction: column`.
 - The checkbox uses `accent-color: #0F766E` and starts `checked`.
-- `type="submit"` and `type="reset"` buttons each have a hover shade.
+- `type="submit"` and `type="reset"` buttons each have a hover shade and lift by `1px`
+  through a `transform` transition.
+- `:focus` draws a `2px` outline ring instead of hiding the outline.
+- `@media (max-width: 640px)` collapses `.dong-2-cot` into one column.
 
 ## Installation & Run
 
@@ -29,7 +34,7 @@ reloads the page.
    browser blocks the submit and points at the field.
 2. Press "Nhập lại" and confirm every control returns to its default value.
 3. Click the words "Số điện thoại" and check focus jumps to that input.
-4. Tab through the fields and watch the border take the teal focus colour.
+4. Tab through the fields and watch the teal focus ring appear around each control.
 
 ## Known issues
 
@@ -49,7 +54,7 @@ reloads the page.
 
 ## Author & Contact
 
-- **Name:** Phu Hoang Thanh
+- **Name:** Hoang Thanh Phu
 - **Student ID:** 2551261067
 - **Email:** phhuhoangthanh@gmail.com
 - **Course:** CSE122 — Fundamental Web Application Development
