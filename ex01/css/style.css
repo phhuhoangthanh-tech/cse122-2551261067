@@ -34,6 +34,11 @@ body {
     background-color: var(--card-bg);
     border: 1px solid var(--border-grey);
     text-align: center;
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+.khung-tho:hover {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
 }
 
 .khung-tho h1 {
