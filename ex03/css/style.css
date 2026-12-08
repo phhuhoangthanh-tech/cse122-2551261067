@@ -4,6 +4,7 @@
     --ink: #0B3D5C;
     --card-bg: rgba(255, 255, 255, 0.95);
     --card-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    --on-ink: #FFFFFF;
 }
 
 * {
@@ -51,7 +52,7 @@ body {
     margin: 0 0 22px;
     padding: 14px 18px;
     background-color: var(--ink);
-    color: #FFFFFF;
+    color: var(--on-ink);
     font-style: italic;
     border-radius: 6px;
 }
