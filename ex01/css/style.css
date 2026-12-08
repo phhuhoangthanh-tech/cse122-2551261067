@@ -1,3 +1,12 @@
+:root {
+    --page-bg: #FFFFFF;
+    --card-bg: #FFFDE7;
+    --title-bg: #FFD9E6;
+    --accent-red: #D40000;
+    --accent-blue: #0033CC;
+    --border-grey: #9E9E9E;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -10,23 +19,28 @@ body {
     justify-content: center;
     align-items: center;
     font-family: "Times New Roman", Times, serif;
-    background-color: #FFFFFF;
+    background-color: var(--page-bg);
+}
+
+.trang-tho {
+    width: 640px;
+    max-width: 100%;
 }
 
 .khung-tho {
     width: 640px;
     max-width: 100%;
     padding: 24px;
-    background-color: #FFFDE7;
-    border: 1px solid #9E9E9E;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-grey);
     text-align: center;
 }
 
 .khung-tho h1 {
     margin: 0 0 20px;
     padding: 6px 0;
-    background-color: #FFD9E6;
-    color: #D40000;
+    background-color: var(--title-bg);
+    color: var(--accent-red);
     font-size: 26px;
     font-weight: bold;
     text-transform: uppercase;
@@ -40,16 +54,16 @@ body {
 }
 
 .kho-xanh {
-    color: #0033CC;
+    color: var(--accent-blue);
 }
 
 .kho-do {
-    color: #D40000;
+    color: var(--accent-red);
 }
 
 .khung-tho hr {
     width: 55%;
     margin: 12px auto;
     border: 0;
-    border-top: 1px solid #0033CC;
+    border-top: 1px solid var(--accent-blue);
 }
