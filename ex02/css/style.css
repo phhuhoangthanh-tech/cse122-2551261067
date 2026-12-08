@@ -48,18 +48,39 @@ body {
     text-align: justify;
 }
 
-.banner p:last-child {
+.banner p:last-of-type {
     margin-bottom: 0;
+}
+
+.lien-he {
+    clear: both;
+    margin-top: 20px;
+    padding-top: 12px;
+    border-top: 1px solid var(--image-border);
+    font-size: 13px;
 }
 
 .anh-noi {
     width: 260px;
     max-width: 100%;
-    height: auto;
     float: right;
     margin: 0 0 14px 18px;
+}
+
+.anh-noi img {
+    display: block;
+    width: 100%;
+    height: auto;
     border: 3px solid var(--image-border);
     border-radius: 4px;
+}
+
+.anh-noi figcaption {
+    margin-top: 6px;
+    color: var(--text-on-gold);
+    font-size: 13px;
+    font-style: italic;
+    text-align: center;
 }
 
 @media (max-width: 700px) {
