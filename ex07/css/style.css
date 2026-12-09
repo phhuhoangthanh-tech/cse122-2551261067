@@ -3,6 +3,7 @@
     --brand-tint: #FBE3E8;
     --page-bg: #F4F6F9;
     --card-bg: #FFFFFF;
+    --ink: #1F2937;
     --rule: #E9E9E9;
     --card-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
 }
@@ -13,6 +14,7 @@
 
 body {
     background-color: var(--page-bg);
+    color: var(--ink);
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
     padding: 30px 15px;
@@ -133,5 +135,21 @@ li {
         padding-top: 14px;
         border-left: none;
         border-top: 1px solid var(--rule);
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --brand: #F0576F;
+        --brand-tint: #2B1A1F;
+        --page-bg: #12161B;
+        --card-bg: #1C222B;
+        --ink: #E6E9EE;
+        --rule: #313A46;
+        --card-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+    }
+
+    header {
+        color: #1A0C10;
     }
 }
