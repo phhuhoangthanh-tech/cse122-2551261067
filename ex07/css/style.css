@@ -49,29 +49,28 @@ header h1 {
 }
 
 .phan-than {
+    display: flex;
+    align-items: stretch;
     padding: 20px;
 }
 
-.cot-phai {
-    float: right;
-    width: 50%;
+.cot-trai {
+    flex: 1;
     padding-right: 20px;
-    border-left: 1px solid var(--rule);
-    margin-bottom: 15px;
 }
 
-.cot-phai img {
+.cot-phai {
+    flex: 1;
+    padding-left: 20px;
+    border-left: 1px solid var(--rule);
+}
+
+.cot-trai img {
     float: right;
     width: 170px;
     height: auto;
     margin: 0 0 10px 14px;
     transition: transform 0.3s ease;
-}
-
-.cot-trai {
-    clear: both;
-    width: 55%;
-    padding-right: 24px;
 }
 
 .muc-chinh {
@@ -104,7 +103,7 @@ li {
     margin-bottom: 6px;
 }
 
-.cot-phai img:hover {
+.cot-trai img:hover {
     transform: scale(1.04);
 }
 
@@ -114,18 +113,25 @@ li {
     }
 
     .phan-than {
+        display: block;
         padding: 14px;
     }
 
-    .cot-phai {
-        float: none;
-        width: 100%;
+    .cot-trai {
         padding-right: 0;
-        border-left: none;
     }
 
-    .cot-trai {
-        width: 100%;
-        padding-right: 0;
+    .cot-trai img {
+        float: none;
+        width: 140px;
+        margin: 0 0 12px;
+    }
+
+    .cot-phai {
+        padding-left: 0;
+        margin-top: 14px;
+        padding-top: 14px;
+        border-left: none;
+        border-top: 1px solid var(--rule);
     }
 }
