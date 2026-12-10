@@ -6,9 +6,10 @@ Course exercise "Bài 12": an interactive perpetual calendar card built with HTM
 CSS3, and vanilla JavaScript — featuring a 4-row bloc calendar display, a
 real-time greeting, and a no-reload date-lookup form.
 
-- `body` tiles the repeating background `images/Nen.gif`, framing a centered
-  `.khung-bai` card (`max-width: 420px`, `rgba(255, 255, 255, 0.94)`,
-  `border-radius: 10px`, and a soft box-shadow).
+- `body` uses a flat `#EEF2F7` background framing a centered `<main
+  class="khung-bai">` card (`max-width: 420px`, `rgba(255, 255, 255, 0.94)`,
+  `border-radius: 10px`, and a soft box-shadow). A screen-reader-only `<h1>`
+  gives the page its heading.
 - `<div class="to-lich" id="ket-qua">` renders four centered lines: year
   (`.nam`, `#C62828`, `14px`), month (`.thang`, `#1565C0`, `18px`), large day
   number (`.ngay`, `#C62828`, `52px`, bold), and weekday (`.thu`, `#1565C0`,
@@ -19,7 +20,7 @@ real-time greeting, and a no-reload date-lookup form.
 - `<form id="form-lich">` uses a `2px solid #1565C0` border with Flexbox
   centering, grouping three `<input type="number">` fields (Day, Month, Year)
   and an `"In lịch"` submit button.
-- `script.js` handles the form `submit` event with `event.preventDefault()`,
+- `js/script.js` handles the form `submit` event with `event.preventDefault()`,
   validates calendar dates using `new Date(year, month - 1, day)`, and formats
   the Vietnamese weekday via `Intl.DateTimeFormat('vi-VN', { weekday: 'long' })`.
 
@@ -43,7 +44,6 @@ dependencies.
 
 ## Screenshot
 
-<!-- Đặt file ảnh ket-qua.png vào thư mục ex12/images/ (hoặc sửa thành ./ket-qua.png nếu để cùng cấp với README.md) -->
 ![ex12 result](images/ket-qua.png)
 
 *Figure: ex12 rendered in Chrome at a desktop window width.*
