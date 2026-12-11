@@ -13,7 +13,7 @@
 body {
     background-color: var(--page-bg);
     color: var(--text);
-    font-family: 'Times New Roman', Times, serif;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
     margin: 0;
     padding: 36px 20px;
 }
@@ -64,7 +64,7 @@ figure img {
 figcaption {
     padding: 10px 14px;
     font-size: 13px;
-    color: var(--text-soft);
+    color: #94A3B8;
 }
 
 figure:hover img {
@@ -84,5 +84,15 @@ figure:hover img {
 
     .luoi-anh {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    figure img {
+        transition: none;
+    }
+
+    figure:hover img {
+        transform: none;
     }
 }
