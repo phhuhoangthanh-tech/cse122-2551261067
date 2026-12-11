@@ -13,9 +13,13 @@ grid. The exercise practises `<figure>` with `<figcaption>` and image cropping.
   `overflow: hidden` and the default figure margin reset to `0`.
 - `figure img` fixes every tile to `height: 170px` and crops with `object-fit: cover`.
 - Each `<img>` declares its real `width`/`height`, so the grid does not jump while the
-  photos load.
+  photos load, and carries `loading="lazy"` / `decoding="async"` for the photos
+  further down the page.
 - `figure:hover img` scales the photo to `1.05`; the card clips it with `overflow: hidden`.
-- `figcaption` keeps the numbered caption inside the dark card.
+- `figcaption` keeps the numbered caption inside the dark card and uses `#94A3B8`,
+  which stays readable on the `#1E293B` card.
+- The page uses a sans-serif stack (`Segoe UI`, Arial) on the dark background.
+- `@media (prefers-reduced-motion: reduce)` turns off the zoom and transition.
 - The six photos are named `1-…jpg` through `6-…jpg` so the grid order is obvious.
 
 ## Installation & Run
