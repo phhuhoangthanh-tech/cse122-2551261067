@@ -64,11 +64,7 @@ tbody td {
 
 th:first-child, td:first-child {
     width: 60px;
-    text-align: left;
-}
-th:last-child, td:last-child {
-    text-align: left;
-
+    text-align: center;
 }
 
 tbody tr:nth-child(odd) {
