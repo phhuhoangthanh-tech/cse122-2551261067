@@ -78,6 +78,7 @@ body {
     border-radius: 8px;
     padding: 12px 14px;
     display: flex;
+    flex-wrap: wrap;
     gap: 10px;
     align-items: center;
     justify-content: center;
@@ -105,6 +106,11 @@ body {
     font-size: 14px;
 }
 
+.nhom-nhap input:focus-visible {
+    outline: 2px solid #1565C0;
+    outline-offset: 1px;
+}
+
 #nam {
     width: 78px;
 }
@@ -123,4 +129,40 @@ body {
 
 .btn-in:hover {
     background-color: #455a64;
+}
+
+.btn-in:focus-visible {
+    outline: 3px solid #0f172a;
+    outline-offset: 2px;
+}
+
+@media (max-width: 420px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    .khung-bai {
+        padding: 14px;
+    }
+
+    .to-lich {
+        padding: 14px 10px;
+    }
+
+    .ngay {
+        font-size: 46px;
+    }
+
+    #form-lich {
+        padding: 10px 8px;
+        gap: 8px;
+    }
+
+    .nhom-nhap input {
+        width: 56px;
+    }
+
+    #nam {
+        width: 66px;
+    }
 }
