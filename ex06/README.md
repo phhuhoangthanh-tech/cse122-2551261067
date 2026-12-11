@@ -11,10 +11,10 @@ markup with `<thead>` and `<tbody>`, collapsed borders and zebra striping.
 - The palette lives in `:root`: `--brand`, `--page-bg`, `--card-bg`, `--row-alt`,
   `--row-hover`, `--rule`.
 - `table` uses `border-collapse: collapse` plus a soft `box-shadow` on the white card.
-- `thead th` paints the orange header row with left-aligned white text.
+- `thead th` carries `scope="col"` and paints the orange header row with white text.
 - `tbody tr:nth-child(odd)` and `:nth-child(even)` alternate the row backgrounds.
 - `tbody td` draws only a `border-bottom`, which keeps the grid lines light.
-- `th:first-child, td:first-child` pin the numbering column to `60px`.
+- `th:first-child, td:first-child` pin the STT column to `60px` and centre it.
 - `tbody tr:hover` tints the row under the cursor.
 - `@media (max-width: 600px)` stacks the photo above the table.
 - The serif stack `"Times New Roman", Times, serif` runs across the whole page.
