@@ -108,7 +108,7 @@ main {
 
 .bai-viet {
     display: grid;
-    grid-template-columns: 1fr 120px;
+    grid-template-columns: 1fr 140px;
     gap: 16px;
     align-items: start;
     padding-bottom: 14px;
@@ -128,8 +128,12 @@ main {
     color: var(--text-soft);
 }
 
+.bai-viet.khong-anh {
+    grid-template-columns: 1fr;
+}
+
 .bai-viet img {
-    width: 120px;
+    width: 140px;
     height: auto;
     display: block;
     border-radius: 3px;
@@ -149,6 +153,16 @@ main {
 
 .cuoi-muc a:hover {
     text-decoration: underline;
+}
+
+.chan-trang {
+    max-width: 780px;
+    margin: 14px auto 0;
+    padding-top: 10px;
+    border-top: 1px solid var(--nav-rule);
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--muted);
 }
 
 .bai-viet img:hover {
