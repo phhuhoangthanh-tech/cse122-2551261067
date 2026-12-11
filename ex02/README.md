@@ -1,9 +1,9 @@
-# ex02 — "Bất đảo Trường Thành phi hảo hán…" (Great Wall Travel Banner)
+# ex02 — "Bất đáo Trường Thành phi hảo hán…" (Great Wall Travel Banner)
 
 ## Description
 
 A promotional article for a China tour built around the headline
-"Bất đảo Trường Thành phi hảo hán…". The exercise practises placing a floated
+"Bất đáo Trường Thành phi hảo hán…". The exercise practises placing a floated
 image inside a text block and styling the surrounding container.
 
 - `<main class="trang-banner">` wraps `<article class="banner">` with `<header>` for the headline.
