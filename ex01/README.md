@@ -7,6 +7,7 @@ practises text formatting, forced line breaks, horizontal rules and
 class-based colouring of each stanza.
 
 - `<main class="trang-tho">` wraps `<article class="khung-tho">`, `<header>` holds the `<h1>`.
+- The `<h1>` reads "BỐN MÙA" and is also uppercase via `text-transform`.
 - `aria-label="Bài thơ Bốn Mùa"` names the block for screen readers.
 - `<br>` breaks the lines inside each stanza, `<hr>` separates the three stanzas.
 - `.kho-xanh` and `.kho-do` colour the stanzas through `var(--accent-blue)` and `var(--accent-red)`.
@@ -33,7 +34,7 @@ Open `index.html` in Chrome or Edge. No dependency, no build step, works offline
 
 ## Screenshot
 
-![ex01 result](images/ket-qua.png)
+![ex01 result](images/result.png)
 
 *Figure: ex01 rendered in Chrome at a desktop window width.*
 
