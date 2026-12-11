@@ -6,6 +6,8 @@ Course exercise "Bài 13": a 7-segment LED clock that shows the current time as
 `hh:mm:ss`, built with HTML5, CSS3, and vanilla JavaScript.
 
 - `<main class="khung">` is centred with Flexbox on a `#ECECEC` page.
+- An `<h1 class="an-voi-trinh-doc">` names the page for screen readers without
+  showing a visible title, so the clock is the only visual content.
 - `<div class="dong-ho" id="dong-ho">` is the black `#000000` panel: six
   `<img class="chu-so">` digits (hours, minutes, seconds) separated by two
   blinking `haicham.gif` colons.
