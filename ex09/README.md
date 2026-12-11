@@ -7,9 +7,10 @@ the left and the detail sections on the right. The exercise practises nested
 grid and flex layouts without any image asset.
 
 - `.the-cv` is a grid of `280px 1fr` with `border-radius: 12px` and `overflow: hidden`.
-- `<main class="khung-cv">` centres the card on the page.
+- `<div class="khung-cv">` is a `flex-direction: column` wrapper that centres the
+  card, with `<main>` holding the `<article class="the-cv">` card.
 - `.cot-trai` is an `<aside>` filled by `linear-gradient(180deg, var(--primary),
-  var(--primary-deep))`.
+  var(--primary-deep))`; a `<header>` wraps the name and the job title.
 - `.avatar` is a 110px circle made with `border-radius: 50%` and flex centring,
   holding the initials instead of a photo.
 - `.lien-he` lists contact lines through HTML entities (`&#9993;`, `&#9742;`, `&#8962;`, `&#9873;`).
@@ -17,6 +18,9 @@ grid and flex layouts without any image asset.
 - The name is the single `<h1>`; every section title is an `<h2>` under it.
 - `.cot-phai h2` underlines each heading with a `2px` bottom border.
 - `.ky-nang li:hover` lifts each pill by `2px` with a `transform`.
+- `.lien-he li` uses `overflow-wrap: break-word`, so a long email never widens
+  the 280px column.
+- A `<footer class="chan-trang">` closes the page with the copyright line.
 - The palette lives in `:root`: `--primary`, `--primary-deep`, `--soft`, `--card-bg`,
   `--page-bg`, `--ink`, `--card-shadow`.
 - `@media (max-width: 700px)` stacks the identity column above the detail column.
