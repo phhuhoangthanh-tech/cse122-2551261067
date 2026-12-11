@@ -11,11 +11,18 @@ and their labels.
 - `:root` holds the teal palette: `--primary`, `--primary-dark`, `--page-bg`,
   `--card-bg`, `--ink`, `--text-soft`, `--chip`, `--chip-hover`.
 - `<input type="email">` and `required` let the browser validate before submit.
+- Name, email and phone also carry `autocomplete` tokens; the required fields
+  expose `aria-required="true"`.
 - `.nhom-nhap` stacks label above control with `flex-direction: column`.
-- The checkbox uses `accent-color: #0F766E` and starts `checked`.
+- Inputs, select and textarea share a base rule (`width: 100%`, `8px 10px`
+  padding, `1px` border, rounded corners, inherited font) and darken their
+  border on hover.
+- The checkbox uses `accent-color: #0F766E` and starts `checked`; it and its
+  label sit side by side at the left edge of the row.
 - `type="submit"` and `type="reset"` buttons each have a hover shade and lift by `1px`
   through a `transform` transition.
 - `:focus` draws a `2px` outline ring instead of hiding the outline.
+- `.the-form` is `max-width: 660px` with `margin: 0 auto`, so the card is centred.
 - `@media (max-width: 640px)` collapses `.dong-2-cot` into one column.
 
 ## Installation & Run
@@ -35,11 +42,6 @@ reloads the page.
 2. Press "Nhập lại" and confirm every control returns to its default value.
 3. Click the words "Số điện thoại" and check focus jumps to that input.
 4. Tab through the fields and watch the teal focus ring appear around each control.
-
-## Known issues
-
-- Inputs, select and textarea have no base `border` or `padding` rule, only a
-  `:focus` one, so they render with browser defaults.
 
 ## Screenshot
 
