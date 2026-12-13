@@ -11,17 +11,6 @@
     --danger-text: #B91C1C;
 }
 
-@media (prefers-color-scheme: dark) {
-    :root {
-        --page-bg: #0F172A;
-        --card-bg: #1E293B;
-        --border-dashed: #334155;
-        --border-input: #475569;
-        --text-main: #F1F5F9;
-        --text--muted: #94A3B8;
-    }
-}
-
 * {
     box-sizing: border-box;
 }
