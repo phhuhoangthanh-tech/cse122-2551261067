@@ -1,0 +1,35 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background-color: #FFF7ED;
+    color: #1F2937;
+    line-height: 1.5;
+}
+
+.khung-trang {
+    min-height: 100vh;
+    display: block;
+    place-items: center;
+    padding: 24px 16px;
+}
+
+.the-dk {
+    width: 560px;
+    max-width: 100%;
+    background-color: #FFFFFF;
+    border: 1px solid #FED7AA;
+    border-radius: 12px;
+    padding: 28px 24px;
+}
+
+.the-dk h1 {
+    margin: 0 0 4px;
+    font-size: 1.5rem;
+    color: #c2410c;
+}
