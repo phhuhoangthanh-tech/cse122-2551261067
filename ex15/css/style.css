@@ -1,0 +1,137 @@
+:root {
+    --page-bg: #f1f5f9;
+    --calc-bg: #111827;
+    --screen-bg: #022c22;
+    --screen-text: #4ade80;
+    --btn-num: #25313f;
+    --btn-op: #0d6efd;
+    --btn-clear: #dc2626;
+    --btn-equals: #16a34a;
+    --text-light: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #0f172a;
+    }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--page-bg);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 12px;
+}
+
+.khung-trang {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Vỏ máy tính: rộng 320px, nền #111827, bo góc 16px, đổ bóng sâu */
+.may-tinh {
+    width: 320px;
+    max-width: 100%;
+    background-color: var(--calc-bg);
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Màn hình hiển thị */
+.man-hinh {
+    background-color: var(--screen-bg);
+    color: var(--screen-text);
+    font-family: "JetBrains Mono", Consolas, "Courier New", monospace;
+    text-align: right;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    overflow-x: auto;
+}
+
+.phep-tinh {
+    font-size: 14px;
+    min-height: 20px;
+    opacity: 0.85;
+    word-break: break-all;
+}
+
+.ket-qua {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-top: 4px;
+}
+
+/* Bàn phím lưới 4 cột x 5 hàng */
+.ban-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.nut {
+    border: none;
+    border-radius: 10px;
+    padding: 15px 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-light);
+    cursor: pointer;
+    transition: transform 0.12s ease, filter 0.15s ease;
+}
+
+.nut-so {
+    background-color: var(--btn-num);
+}
+
+.nut-phep {
+    background-color: var(--btn-op);
+}
+
+.nut-xoa {
+    background-color: var(--btn-clear);
+}
+
+.nut-bang {
+    background-color: var(--btn-equals);
+}
+
+/* Nút số 0 chiếm 2 cột */
+.nut-khong {
+    grid-column: span 2;
+}
+
+.nut:active {
+    transform: scale(0.96);
+}
+
+.nut:focus-visible {
+    outline: 2px solid #93c5fd;
+    outline-offset: 2px;
+}
+
+@media (hover: hover) {
+    .nut:hover {
+        filter: brightness(1.12);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nut {
+        transition: none;
+    }
+    .nut:active {
+        transform: none;
+    }
+}
