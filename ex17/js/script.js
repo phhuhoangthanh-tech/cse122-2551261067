@@ -1,0 +1,35 @@
+const form = document.getElementById('formDangKy');
+const hoTen = document.getElementById('hoTen');
+const email = document.getElementById('email');
+const matKhau = document.getElementById('matKhau');
+const xacNhan = document.getElementById('xacNhan');
+const thongBaoChung = document.getElementById('thongBaoChung');
+
+const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+function datTrangThai(input, loi) {
+    const tb = document.getElementById(`tb-${input.id}`);
+    input.classList.remove('loi', 'ok');
+    tb.classList.remove('loi', 'ok');
+
+    if (loi) {
+        input.classList.add('loi');
+        input.setAttribute('aria-invalid', 'true');
+        tb.classList.add('loi');
+        tb.textContent = `✗ ${loi}`;
+        return false;
+    }
+
+    input.classList.add('ok');
+    input.setAttribute('aria-invalid', 'false');
+    tb.classList.add('ok');
+    tb.textContent = '✓ Hợp lệ';
+    return true;
+}
+
+function kiemTraHoTen() {
+    const val = hoTen.value.trim();
+    if (!val) return datTrangThai(hoTen, 'Không được để trống họ và tên');
+    if (val.length < 2) return datTrangThai(hoTen, 'Họ và tên phải có ít nhất 2 ký tự');
+    return datTrangThai(hoTen, '');
+}
