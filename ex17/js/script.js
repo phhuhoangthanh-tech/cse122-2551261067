@@ -33,3 +33,10 @@ function kiemTraHoTen() {
     if (val.length < 2) return datTrangThai(hoTen, 'Họ và tên phải có ít nhất 2 ký tự');
     return datTrangThai(hoTen, '');
 }
+
+function kiemTraEmail() {
+    const val = email.value.trim();
+    if (!val) return datTrangThai(hoTen, 'Không được để trống họ và tên');
+    if (val.length < 2) return datTrangThai(hoTen, 'Họ và tên phải có ít nhất 2 ký tự');
+    return datTrangThai(hoTen, '');
+}
