@@ -107,3 +107,12 @@ body {
 .nut-khong {
     grid-column: span 2;
 }
+
+.nut:active {
+    transform: scale(0.96);
+}
+
+.nut:focus-visible {
+    outline: 2px solid #93c5fd;
+    outline-offset: 2px;
+}
