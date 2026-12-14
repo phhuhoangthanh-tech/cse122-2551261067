@@ -83,4 +83,27 @@ body {
     padding: 15px 0;
     font-size: 18px;
     font-weight: 600;
+    color: var(--text-light);
+    cursor: pointer;
+    transition: transform 0.12s ease, filter 0.15s ease;
+}
+
+.nut-so {
+    background-color: var(--btn-num);
+}
+
+.nut-phep {
+    background-color: var(--btn-op);
+}
+
+.nut-xoa {
+    background-color: var(--btn-clear);
+}
+
+.nut-bang {
+    background-color: var(--btn-equals);
+}
+
+.nut-khong {
+    grid-column: span 2;
 }
