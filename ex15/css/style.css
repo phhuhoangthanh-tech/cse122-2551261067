@@ -76,3 +76,11 @@ body {
     grid-template-columns: repeat(4, 1fr);
     gap: 10px;
 }
+
+.nut {
+    border: none;
+    border-radius: 10px;
+    padding: 15px 0;
+    font-size: 18px;
+    font-weight: 600;
+}
