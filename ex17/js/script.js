@@ -40,3 +40,10 @@ function kiemTraEmail() {
     if (val.length < 2) return datTrangThai(hoTen, 'Họ và tên phải có ít nhất 2 ký tự');
     return datTrangThai(hoTen, '');
 }
+
+function kiemTraMatKhau() {
+    const val = xacNhan.value;
+    if (!val) return datTrangThai(xacNhan, 'Vui lòng xác nhận mật khẩu');
+    if (val != matKhau.value) return datTrangThai(xacNhan, 'Mật khẩu xác nhận không khớp');
+    return datTrangThai(xacNhan, '');
+}
