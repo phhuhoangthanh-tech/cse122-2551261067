@@ -42,8 +42,15 @@ function kiemTraEmail() {
 }
 
 function kiemTraMatKhau() {
+    const val = matKhau.value;
+    if (!val) return datTrangThai(matKhau, 'Vui lòng xác nhận mật khẩu');
+    if (val.length < 6) return datTrangThai(matKhau, 'Mật khẩu xác nhận không khớp');
+    return datTrangThai(matKhau, '');
+}
+
+function kiemTraXacNhan() {
     const val = xacNhan.value;
     if (!val) return datTrangThai(xacNhan, 'Vui lòng xác nhận mật khẩu');
-    if (val != matKhau.value) return datTrangThai(xacNhan, 'Mật khẩu xác nhận không khớp');
+    if (val !== matKhau.value) return datTrangThai(xacNhan, 'Mật khẩu xác nhận không khớp');
     return datTrangThai(xacNhan, '');
 }
