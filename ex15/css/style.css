@@ -116,3 +116,19 @@ body {
     outline: 2px solid #93c5fd;
     outline-offset: 2px;
 }
+
+@media (hover: hover) {
+    .nut:hover {
+        filter: brightness(1.12);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nut {
+        transition: none;
+    }
+
+    .nut:active {
+        transform: none;
+    }
+}
