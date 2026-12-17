@@ -9,9 +9,18 @@ let danhSach = [
     { id: 3, ten: "Quay video OBS nộp bài", done: false }
 ];
 
+let nextId = 4;
+
 function capNhatThongKe() {
     const chuaXong = danhSach.filter((viec) => !viec.done).length;
     thongKe.textContent = `Còn ${chuaXong} việc chưa hoàn thành`;
+}
+
+function daoTrangThai(id) {
+    danhSach = danhSach.map((viec) =>
+        viec.id === id ? { ...viec, done: !viec.done } : viec
+    );
+    renderDanhSach();
 }
 
 function renderDanhSach() {
@@ -19,6 +28,9 @@ function renderDanhSach() {
 
     danhSach.forEach((viec) => {
         const li = document.createElement("li");
+        li.tabIndex = 0;
+        li.setAttribute("role", "checkbox");
+        li.setAttribute("aria-checked", String(viec.done));
         if (viec.done) {
             li.classList.add("done");
         }
@@ -36,9 +48,16 @@ function renderDanhSach() {
         nutXoa.className = "nut-xoa";
         nutXoa.textContent = "Xoá";
         nutXoa.setAttribute("aria-label", `Xoá công việc: ${viec.ten}`);
+
         li.addEventListener("click", () => {
-            viec.done = !viec.done;
-            renderDanhSach();
+            daoTrangThai(viec.id);
+        });
+
+        li.addEventListener("keydown", (event) => {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                daoTrangThai(viec.id);
+            }
         });
 
         nutXoa.addEventListener("click", (event) => {
@@ -54,4 +73,23 @@ function renderDanhSach() {
     });
 
     capNhatThongKe();
+}
+
+if (formViec && nhapViec && danhSachViec && thongKe) {
+    formViec.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const tenMoi = nhapViec.value.trim();
+        if (!tenMoi) {
+            nhapViec.focus();
+            return;
+        }
+
+        danhSach.push({ id: nextId, ten: tenMoi, done: false });
+        nextId += 1;
+        nhapViec.value = "";
+        nhapViec.focus();
+        renderDanhSach();
+    });
+
+    renderDanhSach();
 }
