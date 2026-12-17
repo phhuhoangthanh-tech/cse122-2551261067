@@ -1,3 +1,29 @@
+:root {
+    --page-bg: #fff7ed;
+    --card-bg: #ffffff;
+    --card-border: #fed7aa;
+    --primary: #c2410c;
+    --primary-hover: #9a3412;
+    --text-main: #1f2937;
+    --text-muted: #6b7280;
+    --input-border: #d1d5db;
+    --error: #dc2626;
+    --error-bg: #fef2f2;
+    --success: #16a34a;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #1c1917;
+        --card-bg: #292524;
+        --card-border: #44403c;
+        --text-main: #f5f5f4;
+        --text-muted: #a8a29e;
+        --input-border: #57534e;
+        --error-bg: #451a1a;
+    }
+}
+
 *,
 *::before,
 *::after {
@@ -7,14 +33,14 @@
 body {
     margin: 0;
     font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-    background-color: #FFF7ED;
-    color: #1F2937;
+    background-color: var(--page-bg);
+    color: var(--text-main);
     line-height: 1.5;
 }
 
 .khung-trang {
     min-height: 100vh;
-    display: block;
+    display: grid;
     place-items: center;
     padding: 24px 16px;
 }
@@ -22,22 +48,23 @@ body {
 .the-dk {
     width: 560px;
     max-width: 100%;
-    background-color: #FFFFFF;
-    border: 1px solid #FED7AA;
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
     border-radius: 12px;
     padding: 28px 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
 }
 
 .the-dk h1 {
     margin: 0 0 4px;
     font-size: 1.5rem;
-    color: #c2410c;
+    color: var(--primary);
 }
 
 .mo-ta {
-    margin: 0 0 4px;
-    font-size: 0.9 rem;
-    color: #6B7280;
+    margin: 0 0 20px;
+    font-size: 0.9rem;
+    color: var(--text-muted);
 }
 
 .nhom-truong {
@@ -54,28 +81,28 @@ body {
 .nhom-truong input {
     width: 100%;
     padding: 10px 12px;
-    border: 1px solid #D1D5DB;
+    border: 1px solid var(--input-border);
     border-radius: 8px;
     font: inherit;
-    background-color: #FFFFFF;
+    background-color: var(--card-bg);
     color: inherit;
     transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 
 .nhom-truong input:focus-visible,
 button[type="submit"]:focus-visible {
-    outline: 2px solid #C2410C;
+    outline: 2px solid var(--primary);
     outline-offset: 2px;
 }
 
 input.loi {
-    border: 2px solid #DC2626;
-    background-color: #FEF2F2;
+    border: 2px solid var(--error);
+    background-color: var(--error-bg);
 }
 
 input.ok {
-    border: 2px solid #16A34A;
-    background-color: #FFFFFF;
+    border: 2px solid var(--success);
+    background-color: var(--card-bg);
 }
 
 .tb {
@@ -85,9 +112,60 @@ input.ok {
 }
 
 .tb.loi {
-    color: #dc2626;
+    color: var(--error);
 }
 
 .tb.ok {
-    color: #16a34a;
+    color: var(--success);
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 12px 16px;
+    margin-top: 4px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--primary);
+    color: #ffffff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+@media (hover: hover) {
+    button[type="submit"]:hover {
+        background-color: var(--primary-hover);
+    }
+}
+
+button[type="submit"]:active {
+    transform: scale(0.99);
+}
+
+.thong-bao-chung {
+    margin: 14px 0 0;
+    min-height: 22px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.thong-bao-chung.loi {
+    color: var(--error);
+}
+
+.thong-bao-chung.ok {
+    color: var(--success);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nhom-truong input,
+    button[type="submit"] {
+        transition: none;
+    }
+
+    button[type="submit"]:active {
+        transform: none;
+    }
 }
