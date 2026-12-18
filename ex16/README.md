@@ -25,6 +25,8 @@ semantic HTML5, CSS custom properties, and vanilla JavaScript DOM manipulation.
 ex16/
 ├── css/
 │   └── style.css
+├── docs/
+│   └── ket-qua.png
 ├── js/
 │   └── script.js
 ├── index.html
@@ -45,6 +47,12 @@ Open `index.html` in Chrome or Edge. No build step and no external libraries.
 1. Type a new task in the input field and click `Thêm` (or press `Enter`).
 2. Click a task row (or focus it and press `Enter`/`Space`) to toggle done.
 3. Click `Xoá` to remove a task; check the footer counter update automatically.
+
+## Screenshot
+
+![ex16 result](docs/ket-qua.png)
+
+*Figure: ex16 To-do list rendered in Chrome.*
 
 ## Author & Contact
 
