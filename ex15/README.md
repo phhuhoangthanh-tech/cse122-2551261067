@@ -25,6 +25,8 @@ HTML5, CSS Grid, CSS custom properties, and vanilla JavaScript.
 ex15/
 ├── css/
 │   └── style.css
+├── docs/
+│   └── ket-qua.png
 ├── js/
 │   └── script.js
 ├── index.html
@@ -45,6 +47,12 @@ Open `index.html` in Chrome or Edge. No build step and no external libraries.
 1. Click calculator buttons or type on the keyboard to enter numbers and operators.
 2. Press `( )` to insert matching opening or closing parentheses.
 3. Press `=` or `Enter` to compute the result; press `C` or `Escape` to reset.
+
+## Screenshot
+
+![ex15 result](docs/ket-qua.png)
+
+*Figure: ex15 calculator rendered in Chrome.*
 
 ## Author & Contact
 
