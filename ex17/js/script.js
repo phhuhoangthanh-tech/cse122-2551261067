@@ -57,11 +57,22 @@ function kiemTraXacNhan() {
     return datTrangThai(xacNhan, '');
 }
 
+function xoaThongBaoChung() {
+    thongBaoChung.classList.remove('loi', 'ok');
+    thongBaoChung.textContent = '';
+}
+
 if (form && hoTen && email && matKhau && xacNhan && thongBaoChung) {
-    hoTen.addEventListener('input', kiemTraHoTen);
+    hoTen.addEventListener('input', () => {
+        kiemTraHoTen();
+        xoaThongBaoChung();
+    });
     hoTen.addEventListener('blur', kiemTraHoTen);
 
-    email.addEventListener('input', kiemTraEmail);
+    email.addEventListener('input', () => {
+        kiemTraEmail();
+        xoaThongBaoChung();
+    });
     email.addEventListener('blur', kiemTraEmail);
 
     matKhau.addEventListener('input', () => {
@@ -69,10 +80,14 @@ if (form && hoTen && email && matKhau && xacNhan && thongBaoChung) {
         if (xacNhan.value) {
             kiemTraXacNhan();
         }
+        xoaThongBaoChung();
     });
     matKhau.addEventListener('blur', kiemTraMatKhau);
 
-    xacNhan.addEventListener('input', kiemTraXacNhan);
+    xacNhan.addEventListener('input', () => {
+        kiemTraXacNhan();
+        xoaThongBaoChung();
+    });
     xacNhan.addEventListener('blur', kiemTraXacNhan);
 
     form.addEventListener('submit', (event) => {
