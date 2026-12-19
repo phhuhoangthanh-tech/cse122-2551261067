@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Minh họa chuyển đổi chế độ Sáng / Tối bằng CSS Custom Properties và JavaScript.">
     <title>Chế độ Tối / Sáng</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -18,9 +19,29 @@
             </button>
         </header>
 
+        <section class="danh-sach-the" aria-label="Các điểm nổi bật">
+            <article class="the">
+                <h2>Biến CSS (CSS Variables)</h2>
+                <p>Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.</p>
+            </article>
 
+            <article class="the">
+                <h2>Chuyển đổi bằng JavaScript</h2>
+                <p>Nút gạt thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.</p>
+            </article>
 
-        <script src="js/script.js"></script>
+            <article class="the">
+                <h2>Chuyển màu mượt</h2>
+                <p>Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
+            </article>
+        </section>
+
+        <p class="trang-thai" id="trang-thai" role="status" aria-live="polite">
+            Đây là giao diện ở chế độ SÁNG (đang bật).
+        </p>
+    </main>
+
+    <script src="js/script.js" defer></script>
 </body>
 
 </html>
