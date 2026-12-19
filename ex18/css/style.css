@@ -3,6 +3,7 @@
     --text-main: #222222;
     --accent-orange: #e65100;
     --aside-border: #2e7d32;
+    --aside-title: #2e7d32;
     --aside-bg: #f4fbf4;
 }
 
@@ -10,6 +11,9 @@
     :root {
         --page-bg: #121518;
         --text-main: #e5e7eb;
+        --accent-orange: #fb923c;
+        --aside-border: #4caf50;
+        --aside-title: #81c784;
         --aside-bg: #172319;
     }
 }
@@ -92,7 +96,7 @@ aside {
 
 aside h2 {
     margin: 0 0 10px;
-    color: var(--aside-border);
+    color: var(--aside-title);
     font-size: 1.25rem;
     font-style: italic;
 }
@@ -117,3 +121,18 @@ aside li {
         columns: 1;
     }
 }
+
+@media (max-width: 480px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    aside {
+        padding: 14px 16px;
+    }
+}
+
