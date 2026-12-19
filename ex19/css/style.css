@@ -4,6 +4,9 @@
     --heading-gold: #c9a227;
     --box-border: #e07b00;
     --place-accent: #c62828;
+    --img-shadow: rgba(0, 0, 0, 0.2);
+    --heading-shadow-dark: rgba(0, 0, 0, 0.25);
+    --heading-shadow-gold: rgba(201, 162, 39, 0.35);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -11,6 +14,8 @@
         --page-bg: #141414;
         --text-main: #e5e7eb;
         --place-accent: #f87171;
+        --img-shadow: rgba(0, 0, 0, 0.55);
+        --heading-shadow-dark: rgba(0, 0, 0, 0.65);
     }
 }
 
@@ -43,7 +48,7 @@ body {
     height: auto;
     display: block;
     border-radius: 8px;
-    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 12px 28px var(--img-shadow);
 }
 
 .cot-chu h1 {
@@ -51,7 +56,7 @@ body {
     font-size: 28px;
     line-height: 1.25;
     margin-bottom: 14px;
-    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.25), 2px 2px 4px rgba(201, 162, 39, 0.35);
+    text-shadow: 1px 1px 0 var(--heading-shadow-dark), 2px 2px 4px var(--heading-shadow-gold);
 }
 
 .noi-dung {
@@ -74,3 +79,22 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+@media (max-width: 480px) {
+    body {
+        padding: 24px 12px;
+    }
+
+    .khung-trang {
+        gap: 20px;
+    }
+
+    .cot-chu h1 {
+        font-size: 24px;
+    }
+
+    .noi-dung {
+        padding: 14px 16px;
+    }
+}
+
