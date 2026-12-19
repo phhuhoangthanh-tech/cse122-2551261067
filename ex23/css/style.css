@@ -1,0 +1,129 @@
+:root {
+    --page-bg: #f8fafc;
+    --text-main: #0f172a;
+    --text-muted: #475569;
+    --card-shadow: rgba(15, 23, 42, 0.14);
+    --overlay-start: rgba(0, 0, 0, 0);
+    --overlay-end: rgba(0, 0, 0, 0.78);
+    --overlay-text: #ffffff;
+    --focus-ring: #2563eb;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #0f172a;
+        --text-main: #f1f5f9;
+        --text-muted: #94a3b8;
+        --card-shadow: rgba(0, 0, 0, 0.45);
+        --focus-ring: #60a5fa;
+    }
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--page-bg);
+    color: var(--text-main);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: 36px 16px;
+}
+
+.khung-trang {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.tieu-de {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.tieu-de h1 {
+    margin: 0 0 8px;
+    font-size: 1.75rem;
+}
+
+.tieu-de p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.luoi-anh {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.o-anh {
+    position: relative;
+    margin: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px var(--card-shadow);
+}
+
+.o-anh img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.lop-phu {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 28px 14px 12px;
+    background: linear-gradient(180deg, var(--overlay-start) 0%, var(--overlay-end) 100%);
+    color: var(--overlay-text);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.o-anh:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+
+@media (hover: hover) {
+    .o-anh:hover img {
+        transform: scale(1.12);
+    }
+}
+
+.o-anh:focus-visible img {
+    transform: scale(1.12);
+}
+
+@media (max-width: 768px) {
+    .luoi-anh {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 24px 12px;
+    }
+
+    .tieu-de h1 {
+        font-size: 1.4rem;
+    }
+
+    .luoi-anh {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o-anh img {
+        transition: none;
+    }
+}
