@@ -1,8 +1,8 @@
 # CSE122 — Fundamental Web Application Development
 
 Coursework archive for the subject *Phát triển ứng dụng web cơ bản* (CSE122),
-Thuy Loi University. Every exercise lives in its own folder and carries its own
-`README.md`.
+Thuy Loi University. Every completed exercise lives in its own folder and
+carries its own `README.md`.
 
 ## Description
 
@@ -62,7 +62,9 @@ https://phhuhoangthanh-tech.github.io/cse122-2551261067/exNN/
 
 ## Screenshot
 
-*Figure: the repository landing page rendered from this README on GitHub.*
+![Sample preview — ex20 CSS3 & SVG Filter Lab](ex20/docs/ket-qua.png)
+
+*Figure: sample exercise preview (`ex20` CSS3 & SVG Filter Lab) rendered in Chrome.*
 
 ## Author & Contact
 
