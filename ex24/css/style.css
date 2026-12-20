@@ -162,6 +162,10 @@ body {
 }
 
 @media (hover: hover) {
+    .plan:not(.hot):hover {
+        transform: translateY(-4px);
+    }
+
     .nut:hover {
         background-color: var(--btn-hover-bg);
     }
