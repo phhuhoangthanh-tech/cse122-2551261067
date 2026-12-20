@@ -6,10 +6,10 @@ Thuy Loi University. Every exercise lives in its own folder and carries its own
 
 ## Description
 
-The eleven exercises form a progressive series: static text and image layout,
-lists, tables, anchor navigation, Flexbox, forms, figures and finally DOM
-events. The code is plain HTML5, CSS3 and vanilla JavaScript — no framework, no
-build step.
+The exercises form a progressive series across HTML5, CSS3, vanilla JavaScript,
+and Bootstrap 6: static text and image layouts, lists, tables, anchor navigation,
+Flexbox, forms, DOM events, CSS Grid Areas, theme toggling, hover effects,
+pricing tables, and responsive UI components.
 
 Repository rules applied to every exercise folder:
 
@@ -49,6 +49,16 @@ https://phhuhoangthanh-tech.github.io/cse122-2551261067/exNN/
 | [ex09](ex09/) | Personal CV built with Flexbox | No |
 | [ex10](ex10/) | Contact form and browser validation | Yes |
 | [ex11](ex11/) | Photo gallery with `figure` / `figcaption` | No |
+| [ex12](ex12/) | Perpetual calendar with DOM rendering | Yes |
+| [ex13](ex13/) | Real-time digital clock | Yes |
+| [ex14](ex14/) | 6 natural wonders of Vietnam gallery | Yes |
+| [ex15](ex15/) | Pocket calculator (recursive-descent parser) | Yes |
+| [ex16](ex16/) | To-do list task manager | Yes |
+| [ex17](ex17/) | Registration form validation | Yes |
+| [ex18](ex18/) | *Bông điên điển* 2-column article & specialty list | No |
+| [ex19](ex19/) | *Mũi Né* 2-column landmark spotlight | No |
+| [ex20](ex20/) | CSS3 & SVG filter lab (13 image effects) | Yes |
+| [ex25](ex25/) | Travel landing page (Bootstrap 5.3 Navbar & Grid) | No |
 
 ## Screenshot
 
