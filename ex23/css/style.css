@@ -120,6 +120,10 @@ body {
     .luoi-anh {
         grid-template-columns: 1fr;
     }
+
+    .lop-phu {
+        padding: 24px 12px 10px;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
