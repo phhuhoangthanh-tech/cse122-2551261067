@@ -101,6 +101,52 @@
 
     <script type="module"
         src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module">
+        const items = [...document.querySelectorAll(".pagination .page-item")];
+        const prevItem = items[0];
+        const nextItem = items[items.length - 1];
+        const pageItems = items.slice(1, -1);
+
+        function setPage(index) {
+            const clamped = Math.max(0, Math.min(pageItems.length - 1, index));
+            pageItems.forEach((item, i) => {
+                const link = item.querySelector(".page-link");
+                const isActive = i === clamped;
+                item.classList.toggle("active", isActive);
+                if (isActive) link.setAttribute("aria-current", "page");
+                else link.removeAttribute("aria-current");
+            });
+            const prevLink = prevItem.querySelector(".page-link");
+            const nextLink = nextItem.querySelector(".page-link");
+            const atStart = clamped === 0;
+            const atEnd = clamped === pageItems.length - 1;
+            prevItem.classList.toggle("disabled", atStart);
+            nextItem.classList.toggle("disabled", atEnd);
+            prevLink.setAttribute("aria-disabled", String(atStart));
+            nextLink.setAttribute("aria-disabled", String(atEnd));
+            prevLink.tabIndex = atStart ? -1 : 0;
+            nextLink.tabIndex = atEnd ? -1 : 0;
+        }
+
+        pageItems.forEach((item, i) => {
+            item.querySelector(".page-link").addEventListener("click", (e) => {
+                e.preventDefault();
+                setPage(i);
+            });
+        });
+
+        prevItem.querySelector(".page-link").addEventListener("click", (e) => {
+            e.preventDefault();
+            const current = pageItems.findIndex((it) => it.classList.contains("active"));
+            setPage(current - 1);
+        });
+
+        nextItem.querySelector(".page-link").addEventListener("click", (e) => {
+            e.preventDefault();
+            const current = pageItems.findIndex((it) => it.classList.contains("active"));
+            setPage(current + 1);
+        });
+    </script>
 </body>
 
 </html>
