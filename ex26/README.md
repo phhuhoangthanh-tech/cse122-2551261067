@@ -6,8 +6,9 @@ Course exercise "Bài 26": a responsive club registration form built with
 **Bootstrap 6 (`6.0.0-alpha.2`)**, ES module script loading, and vanilla
 JavaScript.
 
-- Centered `.card.club-card` (`max-width: 720px`) with `.bg-success` header
-  containing `<h1 class="fs-lg fw-bold mb-0">`.
+- Centered `.card.club-card` (`max-width: 720px`) with a semantic
+  `<header class="card-header bg-success ...">` containing
+  `<h1 class="fs-lg fw-bold mb-0">`.
 - Uses Bootstrap 6 form utilities: `.row.g-5`, `.md:col-6`, `.form-field`,
   `<select class="form-control">`, native `.radio` / `.check` inputs,
   `role="radiogroup"`, `btn-solid theme-secondary` / `theme-success`, and
