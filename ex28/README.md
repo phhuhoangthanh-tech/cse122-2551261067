@@ -8,9 +8,10 @@ Pills and Tab Content.
 
 - Centered `.container` (`max-width: 900px`) with `<header>` and `<h1>`
   *Khám phá điểm đến*.
-- `.carousel.carousel-overlay.slide` (`data-bs-autoplay="true"`) displays three
-  `360px` slides (*Vịnh Hạ Long*, *Hang Sơn Đoòng*, *Thác Bản Giốc*) with
-  utility-built semi-transparent captions and `.carousel-overlay-controls`.
+- `.carousel.carousel-overlay.slide` (`data-bs-autoplay="true"`,
+  `role="region"`, `aria-roledescription="carousel"`) displays three `360px`
+  slides (*Vịnh Hạ Long*, *Hang Sơn Đoòng*, *Thác Bản Giốc*) with utility-built
+  semi-transparent captions and `.carousel-overlay-controls`.
 - Centered `ul.nav.nav-pills` switches three `.tab-pane` panels
   (*Giới thiệu*, *Lịch trình*, *Chi phí*) using `data-bs-toggle="tab"`.
 - Includes `480px` slide height adjustment (`240px`), dark mode tab surface, and
