@@ -119,6 +119,11 @@
             titleEl.textContent = trigger.getAttribute("data-title") || "";
             bodyEl.textContent = trigger.getAttribute("data-info") || "";
         });
+
+        dialog.addEventListener("close", () => {
+            titleEl.textContent = "";
+            bodyEl.textContent = "";
+        });
     </script>
 </body>
 
