@@ -58,7 +58,16 @@ https://phhuhoangthanh-tech.github.io/cse122-2551261067/exNN/
 | [ex18](ex18/) | *Bông điên điển* 2-column article & specialty list | No |
 | [ex19](ex19/) | *Mũi Né* 2-column landmark spotlight | No |
 | [ex20](ex20/) | CSS3 & SVG filter lab (13 image effects) | Yes |
+| [ex21](ex21/) | 4-area portal layout with CSS Grid Areas | No |
+| [ex22](ex22/) | Light / Dark theme toggle (CSS variables & `localStorage`) | Yes |
+| [ex23](ex23/) | 3-column photo gallery with hover zoom | No |
+| [ex24](ex24/) | 3-tier pricing table (pure CSS) | No |
 | [ex25](ex25/) | Travel landing page (Bootstrap 5.3 Navbar & Grid) | No |
+| [ex26](ex26/) | Club registration form (Bootstrap 6) | Yes |
+| [ex27](ex27/) | Destinations with Card, Dialog & Accordion (Bootstrap 6) | Yes |
+| [ex28](ex28/) | Carousel & Nav Pills tabs (Bootstrap 6) | Yes |
+| [ex29](ex29/) | Student grades table & pagination (Bootstrap 6) | Yes |
+| [ex30](ex30/) | Admin dashboard layout (Bootstrap 6) | No |
 
 ## Screenshot
 
