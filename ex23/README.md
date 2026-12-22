@@ -9,7 +9,8 @@ hover zoom and bottom gradient captions built with semantic HTML5 and CSS Grid.
   (`repeat(3, 1fr)`, `gap: 18px`), collapsing to 2 columns at `<= 768px` and
   1 column at `<= 480px`.
 - Each card uses `border-radius: 12px`, `overflow: hidden`, `180px` image height
-  (`object-fit: cover`), and `transform: scale(1.12)` on hover/focus-visible.
+  (`object-fit: cover`), subtle shadow lift, and `transform: scale(1.12)` on
+  hover or keyboard `focus-visible`.
 - Bottom `.lop-phu` `<figcaption>` uses `position: absolute` with a vertical
   `linear-gradient` overlay for readable white captions.
 - All colors are declared in `:root`, with `@media (prefers-color-scheme: dark)`
