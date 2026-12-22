@@ -8,7 +8,7 @@ built with **Bootstrap 6 (`6.0.0-alpha.2`)**.
 - Two-column `.row.g-0.min-vh-100` layout with a fixed `230px` sidebar
   (`aside.sidebar.bg-inverse.fg-white.p-5`, vertical nav with
   `aria-labelledby="sidebar-title"`) and flexible `<main class="col p-7">`.
-- Four KPI stat cards (`.md:col-3`): *Sinh viên* (`128`, `80%`), *Đã nộp*
+- Four semantic `<article class="card ...">` KPI stat cards (`.md:col-3`): *Sinh viên* (`128`, `80%`), *Đã nộp*
   (`96`, `75%`), *Chưa nộp* (`32`, `25%`), and *Điểm TB* (`7.8`, `78%`) with
   `6px` `.progress` bars (`role="progressbar"`, `aria-valuenow`).
 - Chapter progress card (`ul.list-group.list-group-flush`) listing Chapters 1–4
