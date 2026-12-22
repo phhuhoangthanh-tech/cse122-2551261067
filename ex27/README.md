@@ -10,8 +10,8 @@ Course exercise "Bài 27": a responsive travel showcase built with
   *Hang Sơn Đoòng*, *Đồng bằng sông Cửu Long*, and *Động Phong Nha* with
   `175px` `object-fit: cover` images and full-width `Chi tiết` buttons.
 - Clicking `Chi tiết` opens `<dialog class="dialog" id="md">` via
-  `data-bs-toggle="dialog"` and updates `#mdTitle` and `#mdBody` using the
-  `show.bs.dialog` event module listener.
+  `data-bs-toggle="dialog"`, updates `#mdTitle` and `#mdBody` on
+  `show.bs.dialog`, and clears them when the dialog closes.
 - Exclusive FAQ accordion (`div.accordion.theme-primary#ac`) built with two
   `<details class="accordion-item" name="ac">` panels (`Kinh nghiệm du lịch`
   open by default, `Chi phí dự kiến` closed).
