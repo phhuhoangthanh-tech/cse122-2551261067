@@ -11,8 +11,9 @@ pure HTML5, CSS Grid, and Flexbox (no Bootstrap).
 - The highlighted middle card (`.plan.hot`) uses a `2px solid #4f46e5` border,
   `transform: translateY(-10px)`, indigo drop shadow `rgba(79, 70, 229, 0.22)`,
   and a solid `#4f46e5` button.
-- Each card uses column Flexbox with `.quyen-loi { flex: 1; }` so all three CTA
-  buttons align evenly along the bottom edge.
+- Each card uses column Flexbox with `.quyen-loi { flex: 1; }` and matching
+  `id` anchors (`#starter`, `#pro`, `#team`) so all three CTA buttons align
+  evenly and resolve cleanly.
 - Responsive breakpoints at `768px` (stacks to 1 column and removes `translateY`
   on `.plan.hot`) and `480px`, plus dark mode and reduced-motion support.
 
