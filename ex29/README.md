@@ -7,7 +7,8 @@ and interactive pagination built with **Bootstrap 6 (`6.0.0-alpha.2`)**.
 
 - Card header pairs *Bảng kết quả học tập* (`<h4>`) with the semester badge
   `badge badge-lg theme-primary` (*Học kỳ 2 - 2026*).
-- Responsive `.table-responsive` wrapper around `.table.table-striped.table-hover.align-middle`
+- Keyboard-scrollable `.table-responsive` region (`role="region"`,
+  `tabindex="0"`) around `.table.table-striped.table-hover.align-middle`
   with `<thead data-bs-theme="dark">`, six `th[scope="col"]` columns, and five
   student rows (`2251172001`–`2251172005`) using `badge theme-success` (*Đạt*)
   and `badge theme-warning` (*Thi lại*).
