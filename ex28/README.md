@@ -24,7 +24,8 @@ ex28/
 ├── css/
 │   └── style.css
 ├── docs/
-│   └── ket-qua.png
+│   ├── preview-mobile.png
+│   └── preview.png
 ├── images/
 │   ├── 1-vinh-ha-long.jpg
 │   ├── 2-son-doong.jpg
@@ -51,9 +52,13 @@ itinerary, and pricing details.
 
 ## Screenshot
 
-![ex28 result](docs/ket-qua.png)
+![ex28 desktop preview](docs/preview.png)
 
-*Figure: ex28 carousel and tabs rendered in Chrome (desktop light mode).*
+*Figure 1: ex28 carousel and tabs rendered in Chrome (desktop light mode).*
+
+![ex28 mobile preview](docs/preview-mobile.png)
+
+*Figure 2: ex28 responsive mobile carousel (`240px` slide height, `390px` viewport).*
 
 ## Author & Contact
 
