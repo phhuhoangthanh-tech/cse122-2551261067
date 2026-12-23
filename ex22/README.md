@@ -25,7 +25,8 @@ ex22/
 ├── css/
 │   └── style.css
 ├── docs/
-│   └── ket-qua.png
+│   ├── preview-dark.png
+│   └── preview-light.png
 ├── js/
 │   └── script.js
 ├── index.html
@@ -48,9 +49,13 @@ press `Space`/`Enter`) to switch between Light and Dark themes.
 
 ## Screenshot
 
-![ex22 result](docs/ket-qua.png)
+![ex22 light mode preview](docs/preview-light.png)
 
-*Figure: ex22 rendered in Chrome with Dark mode toggled on.*
+*Figure 1: ex22 rendered in Chrome in Light mode.*
+
+![ex22 dark mode preview](docs/preview-dark.png)
+
+*Figure 2: ex22 rendered in Chrome with Dark mode toggled on.*
 
 ## Author & Contact
 
