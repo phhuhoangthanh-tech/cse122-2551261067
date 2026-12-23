@@ -71,9 +71,9 @@ https://phhuhoangthanh-tech.github.io/cse122-2551261067/exNN/
 
 ## Screenshot
 
-![Sample preview — ex20 CSS3 & SVG Filter Lab](ex20/docs/ket-qua.png)
+![Sample preview — ex30 Admin Dashboard](ex30/docs/preview.png)
 
-*Figure: sample exercise preview (`ex20` CSS3 & SVG Filter Lab) rendered in Chrome.*
+*Figure: sample exercise preview (`ex30` Admin Dashboard) rendered in Chrome.*
 
 ## Author & Contact
 
