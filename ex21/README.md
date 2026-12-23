@@ -6,7 +6,7 @@ Course exercise "Bài 21": a 4-region web portal replacing legacy `<frameset>`
 layouts with CSS Grid Areas.
 
 - `grid-template-areas: "banner banner banner" "menu main qc"` with a `200px`
-  left menu, fluid main area, and `190px` right ad column.
+  left menu, fluid main area, and `160px` right ad column.
 - Banner (`#c62828` gradient with `images/Nen_banner.jpg` and
   `images/LogoTT.gif`) displays *Hệ thống bài tập Lập trình Web*.
 - Left menu (`#c62828` → `#8e0000`) lists four course links; `<main>` holds
@@ -22,7 +22,8 @@ ex21/
 ├── css/
 │   └── style.css
 ├── docs/
-│   └── ket-qua.png
+│   ├── preview-mobile.png
+│   └── preview.png
 ├── images/
 │   ├── LogoTT.gif
 │   ├── Nen_banner.jpg
@@ -48,9 +49,13 @@ to verify the stacked mobile layout.
 
 ## Screenshot
 
-![ex21 result](docs/ket-qua.png)
+![ex21 desktop preview](docs/preview.png)
 
-*Figure: ex21 4-area portal rendered in Chrome (desktop light mode).*
+*Figure 1: ex21 4-area portal rendered in Chrome (desktop light mode).*
+
+![ex21 mobile preview](docs/preview-mobile.png)
+
+*Figure 2: ex21 single-column responsive stack below 768px (`390px` viewport).*
 
 ## Author & Contact
 
