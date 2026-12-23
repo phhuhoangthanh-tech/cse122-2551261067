@@ -4,10 +4,13 @@ const STORAGE_KEY = "cse122-ex22-theme";
 
 function readSavedTheme() {
     try {
-        return localStorage.getItem(STORAGE_KEY) === "dark";
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved === "dark") return true;
+        if (saved === "light") return false;
     } catch {
-        return false;
+        // Ignore storage errors in restricted browsing contexts.
     }
+    return window.matchMedia("(prefers-color-scheme: dark)").matches;
 }
 
 function saveTheme(isDark) {
@@ -18,19 +21,31 @@ function saveTheme(isDark) {
     }
 }
 
-function updateThemeUi(isDark) {
-    toggleBtn.setAttribute("aria-pressed", String(isDark));
-    statusEl.textContent = isDark
+function updateThemeUi(isDark, button, outputEl) {
+    button.setAttribute("aria-pressed", String(isDark));
+    outputEl.textContent = isDark
         ? "Đây là giao diện ở chế độ TỐI (đang bật)."
         : "Đây là giao diện ở chế độ SÁNG (đang bật).";
 }
 
-const initialDark = readSavedTheme();
-document.body.classList.toggle("toi", initialDark);
-updateThemeUi(initialDark);
+function applyTheme(isDark) {
+    document.body.classList.toggle("toi", isDark);
+    updateThemeUi(isDark, toggleBtn, statusEl);
+}
+
+applyTheme(readSavedTheme());
+requestAnimationFrame(() => {
+    document.documentElement.classList.add("theme-ready");
+});
 
 toggleBtn.addEventListener("click", () => {
-    const isDark = document.body.classList.toggle("toi");
+    const isDark = !document.body.classList.contains("toi");
+    applyTheme(isDark);
     saveTheme(isDark);
-    updateThemeUi(isDark);
+});
+
+window.addEventListener("storage", (event) => {
+    if (event.key === STORAGE_KEY) {
+        applyTheme(readSavedTheme());
+    }
 });
