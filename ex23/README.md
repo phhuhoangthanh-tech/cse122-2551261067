@@ -23,7 +23,8 @@ ex23/
 ├── css/
 │   └── style.css
 ├── docs/
-│   └── ket-qua.png
+│   ├── preview-mobile.png
+│   └── preview.png
 ├── images/
 │   ├── 1-vinh-ha-long.jpg
 │   ├── 2-son-doong.jpg
@@ -51,9 +52,13 @@ effect while keeping the gradient caption pinned at the bottom.
 
 ## Screenshot
 
-![ex23 result](docs/ket-qua.png)
+![ex23 desktop preview](docs/preview.png)
 
-*Figure: ex23 gallery rendered in Chrome (desktop light mode).*
+*Figure 1: ex23 gallery rendered in Chrome (desktop light mode).*
+
+![ex23 mobile preview](docs/preview-mobile.png)
+
+*Figure 2: ex23 single-column mobile gallery (`390px` viewport).*
 
 ## Author & Contact
 
