@@ -24,7 +24,8 @@ ex30/
 ├── css/
 │   └── style.css
 ├── docs/
-│   └── ket-qua.png
+│   ├── preview-mobile.png
+│   └── preview.png
 ├── index.html
 └── README.md
 ```
@@ -46,9 +47,13 @@ to verify the stacked sidebar and single-column KPI cards.
 
 ## Screenshot
 
-![ex30 result](docs/ket-qua.png)
+![ex30 desktop preview](docs/preview.png)
 
-*Figure: ex30 admin dashboard rendered in Chrome (desktop light mode).*
+*Figure 1: ex30 admin dashboard rendered in Chrome (desktop light mode).*
+
+![ex30 mobile preview](docs/preview-mobile.png)
+
+*Figure 2: ex30 stacked sidebar and KPI cards on mobile (`390px` viewport).*
 
 ## Author & Contact
 

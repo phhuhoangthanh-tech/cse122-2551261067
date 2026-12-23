@@ -19,31 +19,31 @@
                     <ul class="nav flex-column gap-1 mt-5">
                         <li class="nav-item">
                             <a class="nav-link w-100 justify-content-start active bg-primary fg-white rounded"
-                                aria-current="page" href="#">Tổng quan</a>
+                                aria-current="page" href="#overview">Tổng quan</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link w-100 justify-content-start fg-white fg-opacity-50" href="#">Sinh
+                            <a class="nav-link w-100 justify-content-start fg-white fg-opacity-50" href="#students">Sinh
                                 viên</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link w-100 justify-content-start fg-white fg-opacity-50" href="#">Bài tập</a>
+                            <a class="nav-link w-100 justify-content-start fg-white fg-opacity-50" href="#assignments">Bài tập</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link w-100 justify-content-start fg-white fg-opacity-50" href="#">Báo cáo</a>
+                            <a class="nav-link w-100 justify-content-start fg-white fg-opacity-50" href="#reports">Báo cáo</a>
                         </li>
                     </ul>
                 </nav>
             </aside>
 
             <main class="col p-7">
-                <header class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-7">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-7">
                     <h3 class="fw-bold mb-0">Bảng điều khiển học phần Web</h3>
                     <button type="button" class="btn-solid theme-primary btn-sm">+ Thêm bài tập</button>
-                </header>
+                </div>
 
-                <section aria-label="Thống kê tổng quan" class="row g-5 mb-7">
+                <section id="overview" aria-label="Thống kê tổng quan" class="row g-5 mb-7">
                     <div class="md:col-3">
-                        <article class="card shadow-sm border-0 h-100">
+                        <article id="students" class="card shadow-sm border-0 h-100">
                             <div class="card-body">
                                 <div class="fg-3 text-sm">Sinh viên</div>
                                 <h3 class="fw-bold fg-primary mb-0">128</h3>
@@ -56,7 +56,7 @@
                     </div>
 
                     <div class="md:col-3">
-                        <article class="card shadow-sm border-0 h-100">
+                        <article id="assignments" class="card shadow-sm border-0 h-100">
                             <div class="card-body">
                                 <div class="fg-3 text-sm">Đã nộp</div>
                                 <h3 class="fw-bold fg-success mb-0">96</h3>
@@ -95,7 +95,7 @@
                     </div>
                 </section>
 
-                <section class="card shadow-sm border-0" aria-labelledby="progress-heading">
+                <section id="reports" class="card shadow-sm border-0" aria-labelledby="progress-heading">
                     <div id="progress-heading" class="card-header bg-white fw-bold">Tiến độ theo chương</div>
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item d-flex justify-content-between align-items-center gap-3">
