@@ -24,7 +24,8 @@ ex24/
 ├── css/
 │   └── style.css
 ├── docs/
-│   └── ket-qua.png
+│   ├── preview-mobile.png
+│   └── preview.png
 ├── index.html
 └── README.md
 ```
@@ -45,9 +46,13 @@ subtle lift animation, and resize below `768px` to verify the stacked layout.
 
 ## Screenshot
 
-![ex24 result](docs/ket-qua.png)
+![ex24 desktop preview](docs/preview.png)
 
-*Figure: ex24 pricing table rendered in Chrome (desktop light mode).*
+*Figure 1: ex24 pricing table rendered in Chrome (desktop light mode).*
+
+![ex24 mobile preview](docs/preview-mobile.png)
+
+*Figure 2: ex24 single-column responsive stack below 768px (`390px` viewport).*
 
 ## Author & Contact
 
