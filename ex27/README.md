@@ -11,7 +11,7 @@ Course exercise "Bài 27": a responsive travel showcase built with
   `175px` `object-fit: cover` images and full-width `Chi tiết` buttons.
 - Clicking `Chi tiết` opens `<dialog class="dialog" id="md">` via
   `data-bs-toggle="dialog"`, updates `#mdTitle` and `#mdBody` on
-  `show.bs.dialog`, and clears them when the dialog closes.
+  `show.bs.dialog`, and resets them when the dialog closes.
 - Exclusive FAQ accordion (`div.accordion.theme-primary#ac`) built with two
   `<details class="accordion-item" name="ac">` panels (`Kinh nghiệm du lịch`
   open by default, `Chi phí dự kiến` closed).
@@ -24,7 +24,8 @@ ex27/
 ├── css/
 │   └── style.css
 ├── docs/
-│   └── ket-qua.png
+│   ├── preview-mobile.png
+│   └── preview.png
 ├── images/
 │   ├── 2-son-doong.jpg
 │   ├── 5-mekong.jpg
@@ -51,9 +52,13 @@ toggle between the two accordion panels.
 
 ## Screenshot
 
-![ex27 result](docs/ket-qua.png)
+![ex27 desktop preview](docs/preview.png)
 
-*Figure: ex27 travel showcase rendered in Chrome (desktop light mode).*
+*Figure 1: ex27 travel showcase rendered in Chrome (desktop light mode).*
+
+![ex27 mobile preview](docs/preview-mobile.png)
+
+*Figure 2: ex27 single-column mobile card grid and accordion (`390px` viewport).*
 
 ## Author & Contact
 
