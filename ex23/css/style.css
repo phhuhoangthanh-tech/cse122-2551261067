@@ -93,6 +93,7 @@ body {
 .o-anh:focus-visible {
     outline: 3px solid var(--focus-ring);
     outline-offset: 2px;
+    box-shadow: 0 14px 28px var(--card-shadow-hover);
 }
 
 @media (hover: hover) {
@@ -103,10 +104,6 @@ body {
     .o-anh:hover img {
         transform: scale(1.12);
     }
-}
-
-.o-anh:focus-visible {
-    box-shadow: 0 14px 28px var(--card-shadow-hover);
 }
 
 .o-anh:focus-visible img {
