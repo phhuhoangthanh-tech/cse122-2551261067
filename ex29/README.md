@@ -24,7 +24,8 @@ ex29/
 ├── css/
 │   └── style.css
 ├── docs/
-│   └── ket-qua.png
+│   ├── preview-mobile.png
+│   └── preview.png
 ├── index.html
 └── README.md
 ```
@@ -46,9 +47,13 @@ and click **1**, **2**, **3**, **Trước**, or **Sau** to switch pagination sta
 
 ## Screenshot
 
-![ex29 result](docs/ket-qua.png)
+![ex29 desktop preview](docs/preview.png)
 
-*Figure: ex29 grades table and pagination rendered in Chrome (desktop light mode).*
+*Figure 1: ex29 grades table and pagination rendered in Chrome (desktop light mode).*
+
+![ex29 mobile preview](docs/preview-mobile.png)
+
+*Figure 2: ex29 responsive scrollable table at `375px` mobile viewport.*
 
 ## Author & Contact
 
