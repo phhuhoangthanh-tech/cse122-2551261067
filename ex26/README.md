@@ -26,7 +26,8 @@ ex26/
 ├── css/
 │   └── style.css
 ├── docs/
-│   └── ket-qua.png
+│   ├── preview-mobile.png
+│   └── preview.png
 ├── js/
 │   └── script.js
 ├── index.html
@@ -51,9 +52,13 @@ to reset and hide the alert.
 
 ## Screenshot
 
-![ex26 result](docs/ket-qua.png)
+![ex26 desktop preview](docs/preview.png)
 
-*Figure: ex26 club registration form rendered in Chrome (desktop light mode).*
+*Figure 1: ex26 club registration form rendered in Chrome (desktop light mode).*
+
+![ex26 mobile preview](docs/preview-mobile.png)
+
+*Figure 2: ex26 single-column mobile form layout (`390px` viewport).*
 
 ## Author & Contact
 
