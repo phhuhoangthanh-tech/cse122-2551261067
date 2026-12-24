@@ -52,3 +52,15 @@
         animation-duration: 0.01ms !important;
     }
 }
+
+@media print {
+    .carousel-overlay-controls,
+    .nav-pills {
+        display: none !important;
+    }
+
+    .tab-content > .tab-pane {
+        display: block !important;
+        opacity: 1 !important;
+    }
+}
