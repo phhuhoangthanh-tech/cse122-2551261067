@@ -14,8 +14,8 @@ Pills and Tab Content.
   semi-transparent captions and `.carousel-overlay-controls`.
 - Centered `ul.nav.nav-pills` switches three `.tab-pane` panels
   (*Giới thiệu*, *Lịch trình*, *Chi phí*) using `data-bs-toggle="tab"`.
-- Includes `480px` slide height adjustment (`240px`), dark mode tab surface, and
-  reduced-motion support.
+- Includes `480px` mobile padding adjustments while preserving the `360px`
+  slide height, dark mode tab surface, and reduced-motion support.
 
 ## Directory
 
@@ -58,7 +58,15 @@ itinerary, and pricing details.
 
 ![ex28 mobile preview](docs/preview-mobile.png)
 
-*Figure 2: ex28 responsive mobile carousel (`240px` slide height, `390px` viewport).*
+*Figure 2: ex28 responsive mobile carousel and tabs (`390px` viewport).*
+
+## Tested On
+
+- Chrome 120+, Edge 120+, Firefox 121+ (Desktop `1280px` & Mobile `375px`–`390px`, Light & Dark mode).
+
+## License
+
+For educational purposes in CSE122 — Thuy Loi University.
 
 ## Author & Contact
 
