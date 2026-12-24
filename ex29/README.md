@@ -55,6 +55,14 @@ and click **1**, **2**, **3**, **Trước**, or **Sau** to switch pagination sta
 
 *Figure 2: ex29 responsive scrollable table at `375px` mobile viewport.*
 
+## Tested On
+
+- Chrome 120+, Edge 120+, Firefox 121+ (Desktop `1280px` & Mobile `375px`, Light & Dark mode).
+
+## License
+
+For educational purposes in CSE122 — Thuy Loi University.
+
 ## Author & Contact
 
 - **Name:** Hoang Thanh Phu
