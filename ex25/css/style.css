@@ -1,8 +1,51 @@
+:root {
+    --card-img-height: 180px;
+    --dark-page-bg: #121518;
+    --dark-surface: #1c2128;
+    --dark-text: #e6edf3;
+    --dark-muted: #9ca3af;
+    --dark-border: #30363d;
+}
+
 html {
     scroll-behavior: smooth;
 }
 
 .card-img-top {
-    height: 180px;
+    height: var(--card-img-height);
     object-fit: cover;
+}
+
+:is(a, button):focus-visible {
+    outline-offset: 2px;
+}
+
+@media (max-width: 576px) {
+    .hero-box {
+        padding: 1.25rem !important;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body.bg-body-tertiary {
+        background-color: var(--dark-page-bg) !important;
+        color: var(--dark-text);
+    }
+
+    .hero-box,
+    .card {
+        background-color: var(--dark-surface) !important;
+        color: var(--dark-text);
+        border-color: var(--dark-border);
+    }
+
+    .text-muted {
+        color: var(--dark-muted) !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 }
