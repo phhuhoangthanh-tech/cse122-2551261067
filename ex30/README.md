@@ -55,6 +55,14 @@ to verify the stacked sidebar and single-column KPI cards.
 
 *Figure 2: ex30 stacked sidebar and KPI cards on mobile (`390px` viewport).*
 
+## Tested On
+
+- Chrome 120+, Edge 120+, Firefox 121+ (Desktop `1280px` & Mobile `375px`–`390px`, Light & Dark mode).
+
+## License
+
+For educational purposes in CSE122 — Thuy Loi University.
+
 ## Author & Contact
 
 - **Name:** Hoang Thanh Phu
