@@ -14,7 +14,7 @@ pricing tables, and responsive UI components.
 Repository rules applied to every exercise folder:
 
 - One folder per exercise: `exNN/index.html`, `exNN/css/style.css`, `exNN/images/`.
-- Semantic landmarks (`main`, `header`, `nav`, `section`, `article`, `footer`).
+- Semantic HTML5 landmarks fitted to each exercise layout (`header`, `nav`, `main`, `section`, `article`, `aside`, `footer`).
 - Repeated colours declared once in `:root` and consumed through `var()`.
 - A `@media` breakpoint so each page is readable on a phone.
 - A `README.md` with Description, Installation & Run, Usage, Screenshot and
@@ -74,6 +74,14 @@ https://phhuhoangthanh-tech.github.io/cse122-2551261067/exNN/
 ![Sample preview — ex30 Admin Dashboard](ex30/docs/preview.png)
 
 *Figure: sample exercise preview (`ex30` Admin Dashboard) rendered in Chrome.*
+
+## Tested On
+
+- Chrome 120+, Edge 120+, Firefox 121+ (Desktop & Mobile viewports, Light & Dark mode).
+
+## License
+
+For educational purposes in CSE122 — Thuy Loi University.
 
 ## Author & Contact
 
