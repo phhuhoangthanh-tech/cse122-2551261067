@@ -41,3 +41,13 @@
         animation-duration: 0.01ms !important;
     }
 }
+
+@media print {
+    nav {
+        display: none !important;
+    }
+
+    .table-responsive {
+        overflow: visible !important;
+    }
+}
