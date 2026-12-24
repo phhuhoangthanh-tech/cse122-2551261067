@@ -1,7 +1,6 @@
 :root {
     --page-container-max: 900px;
     --slide-height: 360px;
-    --slide-height-mobile: 240px;
     --dark-page-bg: #121518;
     --dark-surface: #1c2128;
     --dark-text: #e6edf3;
@@ -27,8 +26,8 @@
         padding-bottom: 1rem;
     }
 
-    .carousel-item img {
-        height: var(--slide-height-mobile);
+    .tab-content {
+        padding: 1rem;
     }
 }
 
