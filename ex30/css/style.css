@@ -3,6 +3,7 @@
     --progress-height: 6px;
     --touch-target-min: 2.75rem;
     --sidebar-hover-bg: rgba(255, 255, 255, 0.12);
+    --kpi-hover-shadow: rgba(15, 23, 42, 0.12);
     --dark-page-bg: #121518;
     --dark-sidebar-bg: #0d1117;
     --dark-surface: #1c2128;
@@ -17,6 +18,22 @@
 
 .progress {
     --bs-progress-height: var(--progress-height);
+}
+
+article.card h3,
+.badge {
+    font-variant-numeric: tabular-nums;
+}
+
+@media (hover: hover) {
+    article.card {
+        transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    article.card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px var(--kpi-hover-shadow) !important;
+    }
 }
 
 :is(a, button):focus-visible {
@@ -50,6 +67,10 @@
 }
 
 @media (prefers-color-scheme: dark) {
+    :root {
+        --kpi-hover-shadow: rgba(0, 0, 0, 0.45);
+    }
+
     body {
         background-color: var(--dark-page-bg);
         color: var(--dark-text);
