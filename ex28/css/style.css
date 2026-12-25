@@ -1,6 +1,7 @@
 :root {
     --page-container-max: 900px;
     --slide-height: 360px;
+    --touch-target-min: 2.75rem;
     --dark-page-bg: #121518;
     --dark-surface: #1c2128;
     --dark-text: #e6edf3;
@@ -18,6 +19,17 @@
 
 :is(button, a):focus-visible {
     outline-offset: 2px;
+}
+
+.carousel-overlay-controls .btn-icon,
+.nav-pills .nav-link {
+    min-width: var(--touch-target-min);
+    min-height: var(--touch-target-min);
+}
+
+.carousel-overlay-controls .btn-icon:active,
+.nav-pills .nav-link:active {
+    transform: scale(0.97);
 }
 
 @media (max-width: 480px) {
