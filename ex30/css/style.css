@@ -1,6 +1,8 @@
 :root {
     --sidebar-width: 230px;
     --progress-height: 6px;
+    --touch-target-min: 2.75rem;
+    --sidebar-hover-bg: rgba(255, 255, 255, 0.12);
     --dark-page-bg: #121518;
     --dark-sidebar-bg: #0d1117;
     --dark-surface: #1c2128;
@@ -19,6 +21,16 @@
 
 :is(a, button):focus-visible {
     outline-offset: 2px;
+}
+
+.sidebar .nav-link {
+    min-height: var(--touch-target-min);
+    transition: background-color 0.18s ease, opacity 0.18s ease;
+}
+
+.sidebar .nav-link:not(.active):hover {
+    background-color: var(--sidebar-hover-bg);
+    opacity: 1 !important;
 }
 
 @media (max-width: 767.98px) {
