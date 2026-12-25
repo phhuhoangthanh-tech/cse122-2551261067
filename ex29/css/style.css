@@ -1,4 +1,5 @@
 :root {
+    --touch-target-min: 2.75rem;
     --dark-page-bg: #121518;
     --dark-surface: #1c2128;
     --dark-text: #e6edf3;
@@ -7,6 +8,14 @@
 
 .page-link:focus-visible {
     outline-offset: 2px;
+}
+
+.pagination .page-link {
+    min-width: var(--touch-target-min);
+    min-height: var(--touch-target-min);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .table :is(th, td) {
