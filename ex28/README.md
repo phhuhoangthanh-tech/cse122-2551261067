@@ -15,7 +15,10 @@ Pills and Tab Content.
 - Centered `ul.nav.nav-pills` switches three `.tab-pane` panels
   (*Giới thiệu*, *Lịch trình*, *Chi phí*) using `data-bs-toggle="tab"`.
 - Includes `480px` mobile padding adjustments while preserving the `360px`
-  slide height, dark mode tab surface, and reduced-motion support.
+  slide height, `44×44px` minimum touch targets on controls and tabs, bounded
+  caption width (`calc(100% - 7.5rem)`) so overlay text never collides with
+  prev/next buttons on narrow screens, dark mode tab surface, print styles, and
+  reduced-motion support.
 
 ## Directory
 
