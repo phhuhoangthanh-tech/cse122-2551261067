@@ -17,6 +17,11 @@
     object-fit: cover;
 }
 
+.carousel-item > div {
+    width: max-content;
+    max-width: calc(100% - 7.5rem);
+}
+
 :is(button, a):focus-visible {
     outline-offset: 2px;
 }
