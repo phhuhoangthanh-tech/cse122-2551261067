@@ -9,6 +9,15 @@
     outline-offset: 2px;
 }
 
+.table :is(th, td) {
+    white-space: nowrap;
+}
+
+.table td:nth-child(-n+2),
+.table td:nth-child(5) {
+    font-variant-numeric: tabular-nums;
+}
+
 @media (max-width: 480px) {
     body {
         padding-top: 1rem;
