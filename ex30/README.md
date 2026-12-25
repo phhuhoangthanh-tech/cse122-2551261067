@@ -13,9 +13,11 @@ built with **Bootstrap 6 (`6.0.0-alpha.2`)**.
   `6px` `.progress` bars (`role="progressbar"`, `aria-valuenow`).
 - Chapter progress card (`ul.list-group.list-group-flush`) listing Chapters 1–4
   with `badge theme-*` status pills.
-- Stacks sidebar full-width below `768px` and explicitly overrides `.sidebar`
-  background in `@media (prefers-color-scheme: dark)` so `.fg-white` stays
-  legible when Bootstrap 6 flips `.bg-inverse`.
+- Stacks sidebar full-width below `768px`, enforces `44px` touch-target height
+  and hover feedback on sidebar navigation links, aligns KPI figures and badges
+  with `tabular-nums`, and explicitly overrides `.sidebar` background in
+  `@media (prefers-color-scheme: dark)` so `.fg-white` stays legible when
+  Bootstrap 6 flips `.bg-inverse`.
 
 ## Directory
 
