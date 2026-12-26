@@ -16,7 +16,8 @@ and interactive pagination built with **Bootstrap 6 (`6.0.0-alpha.2`)**.
   `1`–`3` and updates `Trước` / `Sau` disabled states and `aria-current="page"`.
 - Includes single-line non-wrapping table cells (`white-space: nowrap`) with
   `tabular-nums` alignment on student IDs and GPAs, `44×44px` minimum touch
-  targets on pagination links, `480px` padding adjustments, dark mode card
+  targets on pagination links, keyboard focus rings on the scrollable table
+  region, `color-scheme: dark`, `480px` padding adjustments, dark mode card
   surface, print styles, and reduced-motion support.
 
 ## Directory
