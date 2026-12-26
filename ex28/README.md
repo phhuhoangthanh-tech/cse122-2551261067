@@ -17,8 +17,9 @@ Pills and Tab Content.
 - Includes `480px` mobile padding adjustments while preserving the `360px`
   slide height, `44×44px` minimum touch targets on controls and tabs, bounded
   caption width (`calc(100% - 7.5rem)`) so overlay text never collides with
-  prev/next buttons on narrow screens, dark mode tab surface, print styles, and
-  reduced-motion support.
+  prev/next buttons on narrow screens, high-contrast `:focus-visible` rings,
+  `color-scheme: dark`, dark mode tab surface, print styles, and reduced-motion
+  support.
 
 ## Directory
 
