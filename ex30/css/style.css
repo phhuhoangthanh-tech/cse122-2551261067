@@ -36,9 +36,18 @@ article.card h3,
         transform: translateY(-2px);
         box-shadow: 0 8px 20px var(--kpi-hover-shadow) !important;
     }
+
+    .list-group-item {
+        transition: background-color 0.15s ease;
+    }
+
+    .list-group-item:hover {
+        background-color: var(--row-hover-bg);
+    }
 }
 
 :is(a, button):focus-visible {
+    outline: 2px solid var(--focus-ring);
     outline-offset: 2px;
 }
 
