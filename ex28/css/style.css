@@ -24,7 +24,17 @@
 }
 
 :is(button, a):focus-visible {
+    outline: 2px solid var(--focus-ring);
     outline-offset: 2px;
+}
+
+.tab-content {
+    line-height: 1.55;
+}
+
+.nav-pills .nav-link:not(.active):hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
 }
 
 .carousel-overlay-controls .btn-icon,
