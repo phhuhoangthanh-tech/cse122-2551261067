@@ -1,5 +1,6 @@
 :root {
     --touch-target-min: 2.75rem;
+    --focus-ring: #2563eb;
     --dark-page-bg: #121518;
     --dark-surface: #1c2128;
     --dark-text: #e6edf3;
@@ -39,6 +40,11 @@
 }
 
 @media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --focus-ring: #60a5fa;
+    }
+
     body {
         background-color: var(--dark-page-bg);
         color: var(--dark-text);
