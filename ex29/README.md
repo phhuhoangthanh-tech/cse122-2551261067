@@ -61,6 +61,7 @@ and click **1**, **2**, **3**, **Trước**, or **Sau** to switch pagination sta
 ## Tested On
 
 - Chrome 120+, Edge 120+, Firefox 121+ (Desktop `1280px` & Mobile `375px`, Light & Dark mode).
+- Verified: zero console/404 errors, non-wrapping badges and table cells, smooth scrollable `375px` table, pagination state switching, and dark `color-scheme`.
 
 ## License
 
