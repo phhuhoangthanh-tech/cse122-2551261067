@@ -27,6 +27,14 @@ article.card h3,
     font-variant-numeric: tabular-nums;
 }
 
+main h3 {
+    text-wrap: balance;
+}
+
+.badge {
+    white-space: nowrap;
+}
+
 @media (hover: hover) {
     article.card {
         transition: transform 0.18s ease, box-shadow 0.18s ease;
