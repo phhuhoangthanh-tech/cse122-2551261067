@@ -54,6 +54,10 @@ header h1,
     transform: scale(0.97);
 }
 
+.tab-pane {
+    scroll-margin-top: 1rem;
+}
+
 @media (max-width: 480px) {
     body {
         padding-top: 1rem;
