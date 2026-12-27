@@ -61,6 +61,7 @@ to verify the stacked sidebar and single-column KPI cards.
 ## Tested On
 
 - Chrome 120+, Edge 120+, Firefox 121+ (Desktop `1280px` & Mobile `375px`–`390px`, Light & Dark mode).
+- Verified: zero console/404 errors, fixed `230px` dark sidebar (`#0d1117`), four `h3.mb-0` KPI cards, non-wrapping chapter pills, and smooth anchor scrolling.
 
 ## License
 
