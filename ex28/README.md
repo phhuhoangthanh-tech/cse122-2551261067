@@ -67,6 +67,7 @@ itinerary, and pricing details.
 ## Tested On
 
 - Chrome 120+, Edge 120+, Firefox 121+ (Desktop `1280px` & Mobile `375px`–`390px`, Light & Dark mode).
+- Verified: zero console/404 errors, balanced headings, exact `360px` slide height, tab switching, keyboard focus rings, and zero horizontal overflow.
 
 ## License
 
