@@ -30,6 +30,12 @@
 
 .tab-content {
     line-height: 1.55;
+    text-wrap: pretty;
+}
+
+header h1,
+.carousel-item h5 {
+    text-wrap: balance;
 }
 
 .nav-pills .nav-link:not(.active):hover {
